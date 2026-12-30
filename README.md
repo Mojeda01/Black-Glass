@@ -37,6 +37,14 @@ There is no engine framework underneath: windowing, memory, descriptors, passes 
 
 <br>
 
+<div align="center">
+<img src="media/rooftop.gif" alt="Panning across a white rooftop city" width="860">
+<br>
+<sub>Rooftop city: a level built entirely from brushes, included as <code>rooftop_city</code>.</sub>
+</div>
+
+<br>
+
 ## Features
 
 ### Rendering
@@ -44,15 +52,34 @@ There is no engine framework underneath: windowing, memory, descriptors, passes 
 | | |
 |---|---|
 | **Lighting** | GGX PBR, image-based lighting, clearcoat, directional shadows, point and spot lights |
+| **Atmosphere** | Light shafts from the sun or moon, with density, tint and quality saved per level |
 | **Glass** | Transmission and sorted alpha blending |
 | **Post** | HDR pipeline, 4x MSAA where supported, bloom, SSAO, ACES / AgX / Khronos Neutral tonemapping |
 | **Scene** | glTF loading, large scenes such as Sponza, glossy floor reflections |
+
+<br>
+
+<div align="center">
+<img src="media/light_shafts.gif" alt="Moonlight falling through a skylight onto a staircase" width="860">
+<br>
+<sub>Light shafts: moonlight falls through a skylight in <code>dark_building</code>.</sub>
+</div>
+
+<br>
+
+<div align="center">
+<img src="media/glow.gif" alt="Glowing screens and lamps in dark rooms" width="860">
+<br>
+<sub>Glowing brushes: lamps, screens and light strips, paired with point and spot lights.</sub>
+</div>
+
+<br>
 
 ### Level editor
 
 | | |
 |---|---|
-| **Brushes** | Box, ramp, stairs, wedge and cylinder, drawn in the viewport with built-in or imported textures |
+| **Brushes** | Box, ramp, stairs, wedge and cylinder, drawn in the viewport with built-in or imported textures and an optional glow |
 | **Placement** | Models, lights and player spawns, with move and rotate gizmos and grid snapping |
 | **Editing** | Undo / redo, copy / paste, box select, groups, hide and lock |
 | **Views** | Perspective, top, front and right |

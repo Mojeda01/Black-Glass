@@ -1,0 +1,14356 @@
+{
+ "version": 1,
+ "brushes": [
+  {
+   "name": "Start tower core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.2,
+    23.4,
+    19.2
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    0.0,
+    0.0,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.2,
+    20
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    22.8,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    19.6,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    16.4,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    13.2,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    10.0,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    6.8,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    3.6,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Start tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    0.4,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 1
+  },
+  {
+   "name": "Glass block",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.7,
+    22.2,
+    20.7
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    -1.0,
+    0,
+    -26.5
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "group": 2
+  },
+  {
+   "name": "Glass block roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    0.8,
+    21
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    -1.0,
+    22.2,
+    -26.5
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 2
+  },
+  {
+   "name": "Middle block core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.2,
+    25.4,
+    19.2
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    2.0,
+    0.0,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.2,
+    20
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    24.8,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    21.6,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    18.4,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    15.2,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    12.0,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    8.8,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    5.6,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 3
+  },
+  {
+   "name": "Middle block floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.0,
+    2.4,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 3
+  },
+  {
+   "name": "White block",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.7,
+    21.7,
+    20.7
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    0,
+    22.5
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 4
+  },
+  {
+   "name": "White block roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    0.8,
+    21
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    21.7,
+    22.5
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 4
+  },
+  {
+   "name": "White block fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    21.7,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    0,
+    11.975
+   ],
+   "yaw": 0.0,
+   "group": 4
+  },
+  {
+   "name": "White block fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    21.7,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -3.0,
+    0,
+    11.975
+   ],
+   "yaw": 0.0,
+   "group": 4
+  },
+  {
+   "name": "White block fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    21.7,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    0,
+    11.975
+   ],
+   "yaw": 0.0,
+   "group": 4
+  },
+  {
+   "name": "White block fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    21.7,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    3.0,
+    0,
+    11.975
+   ],
+   "yaw": 0.0,
+   "group": 4
+  },
+  {
+   "name": "White block fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    21.7,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    6.0,
+    0,
+    11.975
+   ],
+   "yaw": 0.0,
+   "group": 4
+  },
+  {
+   "name": "Goal tower core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.2,
+    27.4,
+    19.2
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    0.0,
+    0.0,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.2,
+    20
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    26.8,
+    48.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    23.6,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    20.4,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    17.2,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    14.0,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    10.8,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    7.6,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    4.4,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Goal tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    1.2,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 5
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    8.85,
+    24,
+    -50.0
+   ],
+   "yaw": 0.0
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.4,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    24,
+    -59.85
+   ],
+   "yaw": 0.0
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    12.4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -8.85,
+    24,
+    -51.8
+   ],
+   "yaw": 0.0,
+   "group": 6
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    3.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -8.85,
+    24,
+    -41.9
+   ],
+   "yaw": 0.0,
+   "group": 6
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.7,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -5.35,
+    24,
+    -40.15
+   ],
+   "yaw": 0.0,
+   "group": 6
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.7,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    5.35,
+    24,
+    -40.15
+   ],
+   "yaw": 0.0,
+   "group": 6
+  },
+  {
+   "name": "Jump mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    0.03,
+    1.2
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    24,
+    -40.6
+   ],
+   "yaw": 0.0,
+   "group": 6
+  },
+  {
+   "name": "Stair house",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    2.7,
+    4
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    5.5,
+    24,
+    -56.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 7
+  },
+  {
+   "name": "Stair house cap",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.3,
+    0.2,
+    4.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    5.5,
+    26.7,
+    -56.0
+   ],
+   "yaw": 0.0,
+   "group": 7
+  },
+  {
+   "name": "Door",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.1,
+    2.1,
+    0.08
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    5.5,
+    24,
+    -53.98
+   ],
+   "yaw": 0.0,
+   "group": 7
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.2,
+    0.35,
+    1.5
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -5.5,
+    24,
+    -52.5
+   ],
+   "yaw": 0.0,
+   "group": 8
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.2,
+    0.9,
+    1.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -5.5,
+    24.35,
+    -52.5
+   ],
+   "yaw": 0.0,
+   "group": 8
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -6.05,
+    25.25,
+    -52.5
+   ],
+   "yaw": 0.0,
+   "group": 8
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -4.95,
+    25.25,
+    -52.5
+   ],
+   "yaw": 0.0,
+   "group": 8
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.2,
+    0.35,
+    1.5
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -5.5,
+    24,
+    -49.5
+   ],
+   "yaw": 0.0,
+   "group": 9
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.2,
+    0.9,
+    1.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -5.5,
+    24.35,
+    -49.5
+   ],
+   "yaw": 0.0,
+   "group": 9
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -6.05,
+    25.25,
+    -49.5
+   ],
+   "yaw": 0.0,
+   "group": 9
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -4.95,
+    25.25,
+    -49.5
+   ],
+   "yaw": 0.0,
+   "group": 9
+  },
+  {
+   "name": "Tank frame",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.6,
+    0.5,
+    2.6
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    6.2,
+    24,
+    -46.8
+   ],
+   "yaw": 0.0,
+   "group": 10
+  },
+  {
+   "name": "Water tank",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    2.6,
+    2.2,
+    2.6
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    6.2,
+    24.5,
+    -46.8
+   ],
+   "yaw": 0.0,
+   "group": 10
+  },
+  {
+   "name": "Tank lid",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    2.08,
+    0.2,
+    2.08
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    6.2,
+    26.7,
+    -46.8
+   ],
+   "yaw": 0.0,
+   "group": 10
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -5.1,
+    24,
+    -58.6
+   ],
+   "yaw": 0.0,
+   "group": 11
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -0.9,
+    24,
+    -58.6
+   ],
+   "yaw": 0.0,
+   "group": 11
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.0,
+    2.6,
+    0.24
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -3.0,
+    25.3,
+    -58.6
+   ],
+   "yaw": 0.0,
+   "group": 11
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.76,
+    0.468,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -3.78,
+    26.34,
+    -58.6
+   ],
+   "yaw": 0.0,
+   "group": 11
+  },
+  {
+   "name": "Antenna",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    7,
+    0.12
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.8,
+    24,
+    -51.0
+   ],
+   "yaw": 0.0,
+   "group": 12
+  },
+  {
+   "name": "Antenna arm",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.2,
+    0.06,
+    0.06
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.8,
+    28.9,
+    -51.0
+   ],
+   "yaw": 0.0,
+   "group": 12
+  },
+  {
+   "name": "Pipe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.2,
+    0.2,
+    11
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -7.5,
+    24.15,
+    -52.5
+   ],
+   "yaw": 0.0,
+   "group": 13
+  },
+  {
+   "name": "Pipe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.2,
+    0.2,
+    11
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -7.0,
+    24.15,
+    -52.5
+   ],
+   "yaw": 0.0,
+   "group": 13
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    21
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -9.85,
+    23,
+    -26.5
+   ],
+   "yaw": 0.0,
+   "group": 13
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    21
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.85,
+    23,
+    -26.5
+   ],
+   "yaw": 0.0,
+   "group": 13
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -5.95,
+    23,
+    -16.15
+   ],
+   "yaw": 0.0,
+   "group": 14
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    4.95,
+    23,
+    -16.15
+   ],
+   "yaw": 0.0,
+   "group": 14
+  },
+  {
+   "name": "Landing mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    0.03,
+    0.8
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    23,
+    -36.6
+   ],
+   "yaw": 0.0,
+   "group": 14
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.2,
+    0.35,
+    2.2
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    4.8,
+    23,
+    -31.5
+   ],
+   "yaw": 0.0,
+   "group": 15
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.2,
+    1.35,
+    2.2
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    4.8,
+    23.35,
+    -31.5
+   ],
+   "yaw": 0.0,
+   "group": 15
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    4.0,
+    24.7,
+    -31.5
+   ],
+   "yaw": 0.0,
+   "group": 15
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    5.6,
+    24.7,
+    -31.5
+   ],
+   "yaw": 0.0,
+   "group": 15
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.2,
+    0.35,
+    1.5
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    5.3,
+    23,
+    -27.5
+   ],
+   "yaw": 0.0,
+   "group": 16
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.2,
+    0.9,
+    1.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    5.3,
+    23.35,
+    -27.5
+   ],
+   "yaw": 0.0,
+   "group": 16
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    4.75,
+    24.25,
+    -27.5
+   ],
+   "yaw": 0.0,
+   "group": 16
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    5.85,
+    24.25,
+    -27.5
+   ],
+   "yaw": 0.0,
+   "group": 16
+  },
+  {
+   "name": "Tank frame",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.0,
+    0.5,
+    3.0
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -7.2,
+    23,
+    -20.5
+   ],
+   "yaw": 0.0,
+   "group": 17
+  },
+  {
+   "name": "Water tank",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    3.0,
+    2.6,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -7.2,
+    23.5,
+    -20.5
+   ],
+   "yaw": 0.0,
+   "group": 17
+  },
+  {
+   "name": "Tank lid",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    2.4,
+    0.2,
+    2.4
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -7.2,
+    26.1,
+    -20.5
+   ],
+   "yaw": 0.0,
+   "group": 17
+  },
+  {
+   "name": "Stair house",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.8,
+    2.7,
+    3.6
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -6.9,
+    23,
+    -31.2
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 18
+  },
+  {
+   "name": "Stair house cap",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.1,
+    0.2,
+    3.9
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.9,
+    25.7,
+    -31.2
+   ],
+   "yaw": 0.0,
+   "group": 18
+  },
+  {
+   "name": "Door",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.1,
+    2.1,
+    0.08
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -6.9,
+    23,
+    -29.38
+   ],
+   "yaw": 0.0,
+   "group": 18
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    7.4,
+    23,
+    -23.6
+   ],
+   "yaw": 0.0,
+   "group": 19
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    7.4,
+    23,
+    -19.4
+   ],
+   "yaw": 0.0,
+   "group": 19
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.24,
+    2.8,
+    6.0
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    7.4,
+    24.3,
+    -21.5
+   ],
+   "yaw": 0.0,
+   "group": 19
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.32,
+    0.504,
+    2.76
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.4,
+    25.42,
+    -22.28
+   ],
+   "yaw": 0.0,
+   "group": 19
+  },
+  {
+   "name": "Vault box",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.2,
+    0.9,
+    1.2
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    23,
+    -27.0
+   ],
+   "yaw": 0.0,
+   "group": 20
+  },
+  {
+   "name": "Skylight",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.0,
+    0.35,
+    3
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    -2.1,
+    23,
+    -22.5
+   ],
+   "yaw": 0.0,
+   "group": 20
+  },
+  {
+   "name": "Pipe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12,
+    0.2,
+    0.2
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -3.0,
+    23.05,
+    -28.9
+   ],
+   "yaw": 0.0,
+   "group": 20
+  },
+  {
+   "name": "Ramp up",
+   "shape": "Ramp",
+   "steps": 8,
+   "size": [
+    2,
+    3,
+    5.4
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    23,
+    -14.5
+   ],
+   "yaw": 0.0,
+   "group": 21
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    10.85,
+    26,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 21
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.85,
+    26,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 22
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.4,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -4.0,
+    26,
+    -11.85
+   ],
+   "yaw": 0.0,
+   "group": 22
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.4,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    6.0,
+    26,
+    -11.85
+   ],
+   "yaw": 0.0,
+   "group": 22
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -4.45,
+    26,
+    7.85
+   ],
+   "yaw": 0.0,
+   "group": 22
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    6.45,
+    26,
+    7.85
+   ],
+   "yaw": 0.0,
+   "group": 22
+  },
+  {
+   "name": "Jump mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    0.03,
+    1.2
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    26,
+    7.4
+   ],
+   "yaw": 0.0,
+   "group": 22
+  },
+  {
+   "name": "Stair house",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    3,
+    4.2
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    7.8,
+    26,
+    -7.9
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 23
+  },
+  {
+   "name": "Stair house cap",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.3,
+    0.2,
+    4.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.8,
+    29,
+    -7.9
+   ],
+   "yaw": 0.0,
+   "group": 23
+  },
+  {
+   "name": "Door",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.1,
+    2.1,
+    0.08
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    7.8,
+    26,
+    -5.78
+   ],
+   "yaw": 0.0,
+   "group": 23
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -5.94,
+    26,
+    -10.0
+   ],
+   "yaw": 0.0,
+   "group": 24
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -2.86,
+    26,
+    -10.0
+   ],
+   "yaw": 0.0,
+   "group": 24
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.4,
+    3.0,
+    0.24
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -4.4,
+    27.3,
+    -10.0
+   ],
+   "yaw": 0.0,
+   "group": 24
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.024,
+    0.54,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -4.972,
+    28.5,
+    -10.0
+   ],
+   "yaw": 0.0,
+   "group": 24
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.4,
+    0.35,
+    2.4
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    7.5,
+    26,
+    -1.5
+   ],
+   "yaw": 0.0,
+   "group": 25
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.4,
+    1.45,
+    2.4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.5,
+    26.35,
+    -1.5
+   ],
+   "yaw": 0.0,
+   "group": 25
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    6.65,
+    27.8,
+    -1.5
+   ],
+   "yaw": 0.0,
+   "group": 25
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    8.35,
+    27.8,
+    -1.5
+   ],
+   "yaw": 0.0,
+   "group": 25
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.4,
+    0.35,
+    1.6
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    7.5,
+    26,
+    3.0
+   ],
+   "yaw": 0.0,
+   "group": 26
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.4,
+    0.95,
+    1.6
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.5,
+    26.35,
+    3.0
+   ],
+   "yaw": 0.0,
+   "group": 26
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    6.9,
+    27.3,
+    3.0
+   ],
+   "yaw": 0.0,
+   "group": 26
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    8.1,
+    27.3,
+    3.0
+   ],
+   "yaw": 0.0,
+   "group": 26
+  },
+  {
+   "name": "Tank frame",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.8,
+    0.5,
+    2.8
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -4.6,
+    26,
+    4.2
+   ],
+   "yaw": 0.0,
+   "group": 27
+  },
+  {
+   "name": "Water tank",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    2.8,
+    2.4,
+    2.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -4.6,
+    26.5,
+    4.2
+   ],
+   "yaw": 0.0,
+   "group": 27
+  },
+  {
+   "name": "Tank lid",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    2.24,
+    0.2,
+    2.24
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -4.6,
+    28.9,
+    4.2
+   ],
+   "yaw": 0.0,
+   "group": 27
+  },
+  {
+   "name": "Antenna",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    9,
+    0.12
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    9.8,
+    26,
+    6.6
+   ],
+   "yaw": 0.0,
+   "group": 28
+  },
+  {
+   "name": "Antenna arm",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.2,
+    0.06,
+    0.06
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    9.8,
+    32.3,
+    6.6
+   ],
+   "yaw": 0.0,
+   "group": 28
+  },
+  {
+   "name": "Antenna",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    6,
+    0.12
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    9.0,
+    26,
+    6.8
+   ],
+   "yaw": 0.0,
+   "group": 29
+  },
+  {
+   "name": "Antenna arm",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.2,
+    0.06,
+    0.06
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    9.0,
+    30.2,
+    6.8
+   ],
+   "yaw": 0.0,
+   "group": 29
+  },
+  {
+   "name": "Vent row",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.8,
+    0.8,
+    5.0
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -4.3,
+    26,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "group": 30
+  },
+  {
+   "name": "Low duct",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.2,
+    0.45,
+    0.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    1.3,
+    26,
+    -3.0
+   ],
+   "yaw": 0.0,
+   "group": 30
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    21
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -8.85,
+    22.5,
+    22.5
+   ],
+   "yaw": 0.0,
+   "group": 30
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    21
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    8.85,
+    22.5,
+    22.5
+   ],
+   "yaw": 0.0,
+   "group": 30
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -5.45,
+    22.5,
+    12.15
+   ],
+   "yaw": 0.0,
+   "group": 31
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    5.45,
+    22.5,
+    12.15
+   ],
+   "yaw": 0.0,
+   "group": 31
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -2.95,
+    22.5,
+    32.85
+   ],
+   "yaw": 0.0,
+   "group": 31
+  },
+  {
+   "name": "Landing mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    0.03,
+    0.8
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    22.5,
+    12.4
+   ],
+   "yaw": 0.0,
+   "group": 31
+  },
+  {
+   "name": "Stair house",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    2.8,
+    4
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.5,
+    16.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 32
+  },
+  {
+   "name": "Stair house cap",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.3,
+    0.2,
+    4.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    25.3,
+    16.0
+   ],
+   "yaw": 0.0,
+   "group": 32
+  },
+  {
+   "name": "Door",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.1,
+    2.1,
+    0.08
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.5,
+    13.98
+   ],
+   "yaw": 0.0,
+   "group": 32
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.6,
+    0.35,
+    1.8
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.5,
+    22.0
+   ],
+   "yaw": 0.0,
+   "group": 33
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.6,
+    1.05,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.85,
+    22.0
+   ],
+   "yaw": 0.0,
+   "group": 33
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -6.65,
+    23.9,
+    22.0
+   ],
+   "yaw": 0.0,
+   "group": 33
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -5.35,
+    23.9,
+    22.0
+   ],
+   "yaw": 0.0,
+   "group": 33
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.6,
+    0.35,
+    1.8
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.5,
+    25.0
+   ],
+   "yaw": 0.0,
+   "group": 34
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.6,
+    1.05,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.85,
+    25.0
+   ],
+   "yaw": 0.0,
+   "group": 34
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -6.65,
+    23.9,
+    25.0
+   ],
+   "yaw": 0.0,
+   "group": 34
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -5.35,
+    23.9,
+    25.0
+   ],
+   "yaw": 0.0,
+   "group": 34
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.6,
+    0.35,
+    1.8
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.5,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 35
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.6,
+    1.05,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.0,
+    22.85,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 35
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -6.65,
+    23.9,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 35
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -5.35,
+    23.9,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 35
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -3.775,
+    22.5,
+    31.6
+   ],
+   "yaw": 0.0,
+   "group": 36
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    0.775,
+    22.5,
+    31.6
+   ],
+   "yaw": 0.0,
+   "group": 36
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.5,
+    3.2,
+    0.24
+   ],
+   "color": [
+    0.95,
+    0.6,
+    0.03
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -1.5,
+    23.8,
+    31.6
+   ],
+   "yaw": 0.0,
+   "group": 36
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.99,
+    0.576,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -2.345,
+    25.08,
+    31.6
+   ],
+   "yaw": 0.0,
+   "group": 36
+  },
+  {
+   "name": "Orange stairs",
+   "shape": "Stairs",
+   "steps": 15,
+   "size": [
+    2.0,
+    5.5,
+    7.4
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    4.2,
+    22.5,
+    25.7
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Stair deck",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.0,
+    0.3,
+    3.6
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    4.2,
+    27.7,
+    31.2
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Gangway",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.2,
+    0.2,
+    5
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    4.2,
+    27.8,
+    35.5
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Deck post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.1,
+    5.2,
+    0.1
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    3.3,
+    22.5,
+    32.55
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Deck rail",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.1,
+    0.1,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    3.3,
+    28.9,
+    31.25
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Deck post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.1,
+    5.2,
+    0.1
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    5.1,
+    22.5,
+    32.55
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Deck rail",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.1,
+    0.1,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    5.1,
+    28.9,
+    31.25
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Gangway rail",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.1,
+    0.1,
+    5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    3.55,
+    28.9,
+    35.5
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Gangway rail",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.1,
+    0.1,
+    5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    4.85,
+    28.9,
+    35.5
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -8.85,
+    28,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    0.42,
+    20
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    8.85,
+    28,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.4,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    28,
+    57.85
+   ],
+   "yaw": 0.0,
+   "group": 37
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.9,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -2.75,
+    28,
+    38.15
+   ],
+   "yaw": 0.0,
+   "group": 38
+  },
+  {
+   "name": "Parapet",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.5,
+    0.42,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    6.95,
+    28,
+    38.15
+   ],
+   "yaw": 0.0,
+   "group": 38
+  },
+  {
+   "name": "Helipad",
+   "shape": "Cylinder",
+   "steps": 40,
+   "size": [
+    10,
+    0.12,
+    10
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    28,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 39
+  },
+  {
+   "name": "Helipad ring",
+   "shape": "Cylinder",
+   "steps": 40,
+   "size": [
+    9.2,
+    0.06,
+    9.2
+   ],
+   "color": [
+    0.95,
+    0.6,
+    0.03
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    28.1,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 39
+  },
+  {
+   "name": "Helipad deck",
+   "shape": "Cylinder",
+   "steps": 40,
+   "size": [
+    8.5,
+    0.1,
+    8.5
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    28.1,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 39
+  },
+  {
+   "name": "Helipad H",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.6,
+    0.05,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -1.3,
+    28.18,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 39
+  },
+  {
+   "name": "Helipad H",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.6,
+    0.05,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    1.3,
+    28.18,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 39
+  },
+  {
+   "name": "Helipad H",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.0,
+    0.05,
+    0.6
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    0.0,
+    28.18,
+    48.0
+   ],
+   "yaw": 0.0,
+   "group": 39
+  },
+  {
+   "name": "Stair house",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.8,
+    2.8,
+    3.4
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -6.1,
+    28,
+    55.3
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 40
+  },
+  {
+   "name": "Stair house cap",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.1,
+    0.2,
+    3.7
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -6.1,
+    30.8,
+    55.3
+   ],
+   "yaw": 0.0,
+   "group": 40
+  },
+  {
+   "name": "Door",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.1,
+    2.1,
+    0.08
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -6.1,
+    28,
+    53.58
+   ],
+   "yaw": 0.0,
+   "group": 40
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.0,
+    0.35,
+    2.0
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    6.6,
+    28,
+    55.6
+   ],
+   "yaw": 0.0,
+   "group": 41
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.0,
+    1.25,
+    2.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    6.6,
+    28.35,
+    55.6
+   ],
+   "yaw": 0.0,
+   "group": 41
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    5.85,
+    29.6,
+    55.6
+   ],
+   "yaw": 0.0,
+   "group": 41
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    7.35,
+    29.6,
+    55.6
+   ],
+   "yaw": 0.0,
+   "group": 41
+  },
+  {
+   "name": "Tank frame",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.4,
+    0.5,
+    2.4
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    7.0,
+    28,
+    41.4
+   ],
+   "yaw": 0.0,
+   "group": 42
+  },
+  {
+   "name": "Water tank",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    2.4,
+    2.0,
+    2.4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    7.0,
+    28.5,
+    41.4
+   ],
+   "yaw": 0.0,
+   "group": 42
+  },
+  {
+   "name": "Tank lid",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    1.92,
+    0.2,
+    1.92
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    7.0,
+    30.5,
+    41.4
+   ],
+   "yaw": 0.0,
+   "group": 42
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    1.45,
+    28,
+    57.2
+   ],
+   "yaw": 0.0,
+   "group": 43
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    4.95,
+    28,
+    57.2
+   ],
+   "yaw": 0.0,
+   "group": 43
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.0,
+    2.6,
+    0.24
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    3.2,
+    29.3,
+    57.2
+   ],
+   "yaw": 0.0,
+   "group": 43
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.3,
+    0.468,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    2.55,
+    30.34,
+    57.2
+   ],
+   "yaw": 0.0,
+   "group": 43
+  },
+  {
+   "name": "Antenna",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    8,
+    0.12
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -8.0,
+    28,
+    40.0
+   ],
+   "yaw": 0.0,
+   "group": 44
+  },
+  {
+   "name": "Antenna arm",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.2,
+    0.06,
+    0.06
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -8.0,
+    33.6,
+    40.0
+   ],
+   "yaw": 0.0,
+   "group": 44
+  },
+  {
+   "name": "Fire stairs",
+   "shape": "Stairs",
+   "steps": 15,
+   "size": [
+    1.9,
+    6,
+    9
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    0,
+    -53.5
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire landing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.9,
+    0.3,
+    2.2
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -12.0,
+    5.7,
+    -47.9
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire stairs",
+   "shape": "Stairs",
+   "steps": 15,
+   "size": [
+    1.9,
+    6,
+    9
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -11.0,
+    6,
+    -53.5
+   ],
+   "yaw": 180.0,
+   "group": 45
+  },
+  {
+   "name": "Fire landing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.9,
+    0.3,
+    2.2
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -12.0,
+    11.7,
+    -59.1
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire stairs",
+   "shape": "Stairs",
+   "steps": 15,
+   "size": [
+    1.9,
+    6,
+    9
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    12,
+    -53.5
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire landing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.9,
+    0.3,
+    2.2
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -12.0,
+    17.7,
+    -47.9
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire stairs",
+   "shape": "Stairs",
+   "steps": 15,
+   "size": [
+    1.9,
+    6,
+    9
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -11.0,
+    18,
+    -53.5
+   ],
+   "yaw": 180.0,
+   "group": 45
+  },
+  {
+   "name": "Fire landing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.9,
+    0.3,
+    2.2
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -12.0,
+    23.7,
+    -59.1
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire walkway",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.05,
+    0.3,
+    2.2
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -9.525,
+    23.7,
+    -59.1
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    23.9,
+    0.12
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -13.84,
+    0,
+    -60.04
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    17.9,
+    0.12
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -13.84,
+    0,
+    -46.89
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    23.9,
+    0.12
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -10.14,
+    0,
+    -60.04
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Fire post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    17.9,
+    0.12
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -10.14,
+    0,
+    -46.89
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Street arrow",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.4,
+    0.03,
+    1.0
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -12.0,
+    0,
+    -61.1
+   ],
+   "yaw": 0.0,
+   "group": 45
+  },
+  {
+   "name": "Black tower",
+   "shape": "Cylinder",
+   "steps": 8,
+   "size": [
+    26,
+    76,
+    26
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    -31.0,
+    0,
+    14.0
+   ],
+   "yaw": 22.5,
+   "group": 46
+  },
+  {
+   "name": "Black tower cap",
+   "shape": "Cylinder",
+   "steps": 8,
+   "size": [
+    24.4,
+    3,
+    24.4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -31.0,
+    76,
+    14.0
+   ],
+   "yaw": 22.5,
+   "group": 46
+  },
+  {
+   "name": "Black tower top",
+   "shape": "Cylinder",
+   "steps": 8,
+   "size": [
+    19.0,
+    3,
+    19.0
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -31.0,
+    79,
+    14.0
+   ],
+   "yaw": 22.5,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 46
+  },
+  {
+   "name": "Black tower rib",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    76,
+    1.6
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -19.85,
+    0,
+    14.0
+   ],
+   "yaw": 0.0,
+   "group": 46
+  },
+  {
+   "name": "Black tower rib",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    76,
+    1.6
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -18.15,
+    0,
+    14.0
+   ],
+   "yaw": 0.0,
+   "group": 46
+  },
+  {
+   "name": "Black tower rib",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.8,
+    76,
+    1.2
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -32.6,
+    0,
+    2.0
+   ],
+   "yaw": 0.0,
+   "group": 46
+  },
+  {
+   "name": "Black tower rib",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.8,
+    76,
+    1.2
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -28.6,
+    0,
+    2.0
+   ],
+   "yaw": 0.0,
+   "group": 46
+  },
+  {
+   "name": "Antenna",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    10,
+    0.12
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -33.0,
+    82,
+    12.0
+   ],
+   "yaw": 0.0,
+   "group": 47
+  },
+  {
+   "name": "Antenna arm",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.2,
+    0.06,
+    0.06
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -33.0,
+    89.0,
+    12.0
+   ],
+   "yaw": 0.0,
+   "group": 47
+  },
+  {
+   "name": "Antenna",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.12,
+    7,
+    0.12
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -29.0,
+    82,
+    16.0
+   ],
+   "yaw": 0.0,
+   "group": 48
+  },
+  {
+   "name": "Antenna arm",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.2,
+    0.06,
+    0.06
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -29.0,
+    86.9,
+    16.0
+   ],
+   "yaw": 0.0,
+   "group": 48
+  },
+  {
+   "name": "Dark slab",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.7,
+    57.2,
+    13.7
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    -27.0,
+    0,
+    43.0
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "group": 49
+  },
+  {
+   "name": "Dark slab roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    14,
+    0.8,
+    14
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    -27.0,
+    57.2,
+    43.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 49
+  },
+  {
+   "name": "Dark slab fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    57.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -31.2,
+    0,
+    35.975
+   ],
+   "yaw": 0.0,
+   "group": 49
+  },
+  {
+   "name": "Dark slab fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    57.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -28.4,
+    0,
+    35.975
+   ],
+   "yaw": 0.0,
+   "group": 49
+  },
+  {
+   "name": "Dark slab fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    57.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -25.6,
+    0,
+    35.975
+   ],
+   "yaw": 0.0,
+   "group": 49
+  },
+  {
+   "name": "Dark slab fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    57.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -22.8,
+    0,
+    35.975
+   ],
+   "yaw": 0.0,
+   "group": 49
+  },
+  {
+   "name": "Dark slab crown",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.64,
+    3,
+    10.64
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -27.0,
+    58,
+    43.0
+   ],
+   "yaw": 0.0,
+   "group": 50
+  },
+  {
+   "name": "Dark slab crown top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.0,
+    2.5,
+    7.0
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -27.0,
+    61,
+    43.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 50
+  },
+  {
+   "name": "Dark slab spire",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    9.5,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -27.0,
+    63.5,
+    43.0
+   ],
+   "yaw": 0.0,
+   "group": 50
+  },
+  {
+   "name": "Striped tower core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    15.2,
+    71.4,
+    17.2
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    29.0,
+    0.0,
+    11.0
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    1.2,
+    18
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    70.8,
+    11.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    66.6,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    62.4,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    58.2,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    54.0,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    49.8,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    45.6,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    41.4,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    37.2,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    33.0,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    28.8,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    24.6,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    20.4,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    16.2,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    12.0,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    7.8,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    2.1,
+    18
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    3.6,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 51
+  },
+  {
+   "name": "Striped tower crown",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.16,
+    3,
+    14.16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    72,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 52
+  },
+  {
+   "name": "Striped tower crown top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.0,
+    2.5,
+    10.0
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    75,
+    11.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 52
+  },
+  {
+   "name": "Striped tower spire",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    9.5,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    77.5,
+    11.0
+   ],
+   "yaw": 0.0,
+   "group": 52
+  },
+  {
+   "name": "Striped tower spine",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6,
+    75,
+    1.1
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    29.0,
+    0,
+    1.85
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 53
+  },
+  {
+   "name": "White tower core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    14,
+    70,
+    14
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    17.0,
+    0,
+    83.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 54
+  },
+  {
+   "name": "White tower pier",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    78,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    11.0,
+    0,
+    77.0
+   ],
+   "yaw": 0.0,
+   "group": 54
+  },
+  {
+   "name": "White tower pier",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    78,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    23.0,
+    0,
+    77.0
+   ],
+   "yaw": 0.0,
+   "group": 54
+  },
+  {
+   "name": "White tower pier",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    78,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    11.0,
+    0,
+    89.0
+   ],
+   "yaw": 0.0,
+   "group": 54
+  },
+  {
+   "name": "White tower pier",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    78,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    23.0,
+    0,
+    89.0
+   ],
+   "yaw": 0.0,
+   "group": 54
+  },
+  {
+   "name": "White tower rib",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.8,
+    74,
+    1.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    17.0,
+    0,
+    75.7
+   ],
+   "yaw": 0.0,
+   "group": 54
+  },
+  {
+   "name": "TV tower foot",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    12,
+    6,
+    12
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    0,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower shaft",
+   "shape": "Cylinder",
+   "steps": 24,
+   "size": [
+    4.6,
+    72,
+    4.6
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    6,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower pod",
+   "shape": "Cylinder",
+   "steps": 28,
+   "size": [
+    7.2,
+    2,
+    7.2
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    72,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower pod",
+   "shape": "Cylinder",
+   "steps": 28,
+   "size": [
+    10,
+    2,
+    10
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    74,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower pod",
+   "shape": "Cylinder",
+   "steps": 28,
+   "size": [
+    12,
+    4,
+    12
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    -13.0,
+    76,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower pod",
+   "shape": "Cylinder",
+   "steps": 28,
+   "size": [
+    13.2,
+    2,
+    13.2
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    80,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower pod",
+   "shape": "Cylinder",
+   "steps": 28,
+   "size": [
+    10,
+    4,
+    10
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    82,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower pod",
+   "shape": "Cylinder",
+   "steps": 28,
+   "size": [
+    6,
+    3,
+    6
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    86,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "TV tower needle",
+   "shape": "Cylinder",
+   "steps": 12,
+   "size": [
+    1.4,
+    13,
+    1.4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -13.0,
+    89,
+    97.0
+   ],
+   "yaw": 0.0,
+   "group": 55
+  },
+  {
+   "name": "Tower crane block",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    15.7,
+    37.2,
+    19.7
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -24.0,
+    0,
+    -24.0
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "group": 56
+  },
+  {
+   "name": "Tower crane block roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    0.8,
+    20
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    -24.0,
+    37.2,
+    -24.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 56
+  },
+  {
+   "name": "Crane mast",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.4,
+    24,
+    1.4
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -24.3,
+    38,
+    -24.3
+   ],
+   "yaw": 0.0,
+   "group": 57
+  },
+  {
+   "name": "Crane jib",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    32,
+    1.2,
+    1.2
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -22.0,
+    62,
+    -24.3
+   ],
+   "yaw": 0.0,
+   "group": 57
+  },
+  {
+   "name": "Crane weight",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.5,
+    2.5,
+    2.0
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -36.25,
+    59.5,
+    -24.3
+   ],
+   "yaw": 0.0,
+   "group": 57
+  },
+  {
+   "name": "Crane cab",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.6,
+    2.4,
+    1.4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -25.8,
+    59.6,
+    -24.3
+   ],
+   "yaw": 0.0,
+   "group": 57
+  },
+  {
+   "name": "Crane top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.4,
+    4.8,
+    0.4
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -24.3,
+    63.2,
+    -24.3
+   ],
+   "yaw": 0.0,
+   "group": 57
+  },
+  {
+   "name": "Crane cable",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.1,
+    16,
+    0.1
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -10.0,
+    46,
+    -24.3
+   ],
+   "yaw": 0.0,
+   "group": 57
+  },
+  {
+   "name": "Left offices core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    15.2,
+    17.4,
+    25.2
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    -25.0,
+    0.0,
+    -53.0
+   ],
+   "yaw": 0.0,
+   "group": 58
+  },
+  {
+   "name": "Left offices roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    1.2,
+    26
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    -25.0,
+    16.8,
+    -53.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 58
+  },
+  {
+   "name": "Left offices floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -25.0,
+    13.6,
+    -53.0
+   ],
+   "yaw": 0.0,
+   "group": 58
+  },
+  {
+   "name": "Left offices floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -25.0,
+    10.4,
+    -53.0
+   ],
+   "yaw": 0.0,
+   "group": 58
+  },
+  {
+   "name": "Left offices floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -25.0,
+    7.2,
+    -53.0
+   ],
+   "yaw": 0.0,
+   "group": 58
+  },
+  {
+   "name": "Left offices floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -25.0,
+    4.0,
+    -53.0
+   ],
+   "yaw": 0.0,
+   "group": 58
+  },
+  {
+   "name": "Left offices floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -25.0,
+    0.8,
+    -53.0
+   ],
+   "yaw": 0.0,
+   "group": 58
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -28.15,
+    18,
+    -44.0
+   ],
+   "yaw": 0.0,
+   "group": 59
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -21.85,
+    18,
+    -44.0
+   ],
+   "yaw": 0.0,
+   "group": 59
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.0,
+    4.0,
+    0.24
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -25.0,
+    19.3,
+    -44.0
+   ],
+   "yaw": 0.0,
+   "group": 59
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.14,
+    0.72,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -26.17,
+    20.9,
+    -44.0
+   ],
+   "yaw": 0.0,
+   "group": 59
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    0.35,
+    3.0
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -22.0,
+    18,
+    -52.0
+   ],
+   "yaw": 0.0,
+   "group": 60
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    1.65,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -22.0,
+    18.35,
+    -52.0
+   ],
+   "yaw": 0.0,
+   "group": 60
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -23.0,
+    20,
+    -52.0
+   ],
+   "yaw": 0.0,
+   "group": 60
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -21.0,
+    20,
+    -52.0
+   ],
+   "yaw": 0.0,
+   "group": 60
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    0.35,
+    3.0
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    -28.0,
+    18,
+    -56.0
+   ],
+   "yaw": 0.0,
+   "group": 61
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    1.65,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -28.0,
+    18.35,
+    -56.0
+   ],
+   "yaw": 0.0,
+   "group": 61
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -29.0,
+    20,
+    -56.0
+   ],
+   "yaw": 0.0,
+   "group": 61
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -27.0,
+    20,
+    -56.0
+   ],
+   "yaw": 0.0,
+   "group": 61
+  },
+  {
+   "name": "Right offices",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.7,
+    19.2,
+    21.7
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    25.0,
+    0,
+    -51.0
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "group": 62
+  },
+  {
+   "name": "Right offices roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    0.8,
+    22
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    25.0,
+    19.2,
+    -51.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 62
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    17.0,
+    20,
+    -53.15
+   ],
+   "yaw": 0.0,
+   "group": 63
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    17.0,
+    20,
+    -46.85
+   ],
+   "yaw": 0.0,
+   "group": 63
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.24,
+    4.0,
+    9.0
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    17.0,
+    21.3,
+    -50.0
+   ],
+   "yaw": 0.0,
+   "group": 63
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.32,
+    0.72,
+    4.14
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    17.0,
+    22.9,
+    -51.17
+   ],
+   "yaw": 0.0,
+   "group": 63
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    0.35,
+    3.0
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    25.0,
+    20,
+    -47.0
+   ],
+   "yaw": 0.0,
+   "group": 64
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    1.65,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    25.0,
+    20.35,
+    -47.0
+   ],
+   "yaw": 0.0,
+   "group": 64
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    22,
+    -47.0
+   ],
+   "yaw": 0.0,
+   "group": 64
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    26.0,
+    22,
+    -47.0
+   ],
+   "yaw": 0.0,
+   "group": 64
+  },
+  {
+   "name": "Tank frame",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    0.5,
+    4
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    28.0,
+    20,
+    -55.0
+   ],
+   "yaw": 0.0,
+   "group": 65
+  },
+  {
+   "name": "Water tank",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    4,
+    3.0,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    28.0,
+    20.5,
+    -55.0
+   ],
+   "yaw": 0.0,
+   "group": 65
+  },
+  {
+   "name": "Tank lid",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    3.2,
+    0.2,
+    3.2
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    28.0,
+    23.5,
+    -55.0
+   ],
+   "yaw": 0.0,
+   "group": 65
+  },
+  {
+   "name": "Right mid core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.2,
+    16.4,
+    25.2
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    24.0,
+    0.0,
+    -21.0
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "group": 66
+  },
+  {
+   "name": "Right mid roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.2,
+    26
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    15.8,
+    -21.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 66
+  },
+  {
+   "name": "Right mid floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    12.6,
+    -21.0
+   ],
+   "yaw": 0.0,
+   "group": 66
+  },
+  {
+   "name": "Right mid floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    9.4,
+    -21.0
+   ],
+   "yaw": 0.0,
+   "group": 66
+  },
+  {
+   "name": "Right mid floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    6.2,
+    -21.0
+   ],
+   "yaw": 0.0,
+   "group": 66
+  },
+  {
+   "name": "Right mid floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.5,
+    26
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    3.0,
+    -21.0
+   ],
+   "yaw": 0.0,
+   "group": 66
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    0.35,
+    3.0
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    20.0,
+    17,
+    -28.0
+   ],
+   "yaw": 0.0,
+   "group": 67
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    1.65,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    20.0,
+    17.35,
+    -28.0
+   ],
+   "yaw": 0.0,
+   "group": 67
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    19.0,
+    19,
+    -28.0
+   ],
+   "yaw": 0.0,
+   "group": 67
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    21.0,
+    19,
+    -28.0
+   ],
+   "yaw": 0.0,
+   "group": 67
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    0.35,
+    3.0
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    20.0,
+    17,
+    -20.0
+   ],
+   "yaw": 0.0,
+   "group": 68
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    1.65,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    20.0,
+    17.35,
+    -20.0
+   ],
+   "yaw": 0.0,
+   "group": 68
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    19.0,
+    19,
+    -20.0
+   ],
+   "yaw": 0.0,
+   "group": 68
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    21.0,
+    19,
+    -20.0
+   ],
+   "yaw": 0.0,
+   "group": 68
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    21.2,
+    17,
+    -11.0
+   ],
+   "yaw": 0.0,
+   "group": 69
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    26.8,
+    17,
+    -11.0
+   ],
+   "yaw": 0.0,
+   "group": 69
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.0,
+    4.0,
+    0.24
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    18.3,
+    -11.0
+   ],
+   "yaw": 0.0,
+   "group": 69
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.68,
+    0.72,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    22.96,
+    19.9,
+    -11.0
+   ],
+   "yaw": 0.0,
+   "group": 69
+  },
+  {
+   "name": "White low",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    15.7,
+    23.2,
+    17.7
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    0,
+    35.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 70
+  },
+  {
+   "name": "White low roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    0.8,
+    18
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    23.2,
+    35.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 70
+  },
+  {
+   "name": "White low fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    23.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    19.2,
+    0,
+    25.975
+   ],
+   "yaw": 0.0,
+   "group": 70
+  },
+  {
+   "name": "White low fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    23.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    22.4,
+    0,
+    25.975
+   ],
+   "yaw": 0.0,
+   "group": 70
+  },
+  {
+   "name": "White low fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    23.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    25.6,
+    0,
+    25.975
+   ],
+   "yaw": 0.0,
+   "group": 70
+  },
+  {
+   "name": "White low fin",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.7,
+    23.2,
+    0.45
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    28.8,
+    0,
+    25.975
+   ],
+   "yaw": 0.0,
+   "group": 70
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    21.2,
+    24,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 71
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    26.8,
+    24,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 71
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.0,
+    3.6,
+    0.24
+   ],
+   "color": [
+    0.8,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    24.0,
+    25.3,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 71
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.68,
+    0.648,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    22.96,
+    26.74,
+    28.0
+   ],
+   "yaw": 0.0,
+   "group": 71
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    0.35,
+    3.0
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    20.0,
+    24,
+    38.0
+   ],
+   "yaw": 0.0,
+   "group": 72
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    1.65,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    20.0,
+    24.35,
+    38.0
+   ],
+   "yaw": 0.0,
+   "group": 72
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    19.0,
+    26,
+    38.0
+   ],
+   "yaw": 0.0,
+   "group": 72
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    21.0,
+    26,
+    38.0
+   ],
+   "yaw": 0.0,
+   "group": 72
+  },
+  {
+   "name": "Tank frame",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4,
+    0.5,
+    4
+   ],
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    28.0,
+    24,
+    38.0
+   ],
+   "yaw": 0.0,
+   "group": 73
+  },
+  {
+   "name": "Water tank",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    4,
+    3.0,
+    4
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    28.0,
+    24.5,
+    38.0
+   ],
+   "yaw": 0.0,
+   "group": 73
+  },
+  {
+   "name": "Tank lid",
+   "shape": "Cylinder",
+   "steps": 20,
+   "size": [
+    3.2,
+    0.2,
+    3.2
+   ],
+   "color": [
+    0.02,
+    0.12,
+    0.62
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "position": [
+    28.0,
+    27.5,
+    38.0
+   ],
+   "yaw": 0.0,
+   "group": 73
+  },
+  {
+   "name": "Left low core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.7,
+    19.4,
+    15.2
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    -21.25,
+    0.0,
+    64.0
+   ],
+   "yaw": 0.0,
+   "group": 74
+  },
+  {
+   "name": "Left low roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.5,
+    1.2,
+    16
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    -21.25,
+    18.8,
+    64.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 74
+  },
+  {
+   "name": "Left low floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.5,
+    1.5,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -21.25,
+    15.6,
+    64.0
+   ],
+   "yaw": 0.0,
+   "group": 74
+  },
+  {
+   "name": "Left low floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.5,
+    1.5,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -21.25,
+    12.4,
+    64.0
+   ],
+   "yaw": 0.0,
+   "group": 74
+  },
+  {
+   "name": "Left low floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.5,
+    1.5,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -21.25,
+    9.2,
+    64.0
+   ],
+   "yaw": 0.0,
+   "group": 74
+  },
+  {
+   "name": "Left low floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.5,
+    1.5,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -21.25,
+    6.0,
+    64.0
+   ],
+   "yaw": 0.0,
+   "group": 74
+  },
+  {
+   "name": "Left low floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.5,
+    1.5,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -21.25,
+    2.8,
+    64.0
+   ],
+   "yaw": 0.0,
+   "group": 74
+  },
+  {
+   "name": "AC base",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    0.35,
+    3.0
+   ],
+   "color": [
+    0.95,
+    0.28,
+    0.02
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -20.0,
+    20,
+    62.0
+   ],
+   "yaw": 0.0,
+   "group": 75
+  },
+  {
+   "name": "AC unit",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0,
+    1.65,
+    3.0
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -20.0,
+    20.35,
+    62.0
+   ],
+   "yaw": 0.0,
+   "group": 75
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -21.0,
+    22,
+    62.0
+   ],
+   "yaw": 0.0,
+   "group": 75
+  },
+  {
+   "name": "AC fan",
+   "shape": "Cylinder",
+   "steps": 16,
+   "size": [
+    0.84,
+    0.08,
+    0.84
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -19.0,
+    22,
+    62.0
+   ],
+   "yaw": 0.0,
+   "group": 75
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -23.1,
+    20,
+    58.0
+   ],
+   "yaw": 0.0,
+   "group": 76
+  },
+  {
+   "name": "Sign post",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.14,
+    1.3,
+    0.14
+   ],
+   "color": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -18.9,
+    20,
+    58.0
+   ],
+   "yaw": 0.0,
+   "group": 76
+  },
+  {
+   "name": "Sign",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.0,
+    3.0,
+    0.24
+   ],
+   "color": [
+    0.95,
+    0.6,
+    0.03
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "position": [
+    -21.0,
+    21.3,
+    58.0
+   ],
+   "yaw": 0.0,
+   "group": 76
+  },
+  {
+   "name": "Sign stripe",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    2.76,
+    0.54,
+    0.32
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -21.78,
+    22.5,
+    58.0
+   ],
+   "yaw": 0.0,
+   "group": 76
+  },
+  {
+   "name": "Left near",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.5,
+    0.1,
+    9.7
+   ],
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "position": [
+    -14.1,
+    0,
+    25.0
+   ],
+   "yaw": 0.0,
+   "group": 77
+  },
+  {
+   "name": "Left near roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    1.8,
+    0.8,
+    10
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    -14.1,
+    0.1,
+    25.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 77
+  },
+  {
+   "name": "Back tower A",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    15.7,
+    45.2,
+    13.7
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    -18.0,
+    0,
+    -81.0
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "group": 78
+  },
+  {
+   "name": "Back tower A roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    16,
+    0.8,
+    14
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    -18.0,
+    45.2,
+    -81.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 78
+  },
+  {
+   "name": "Back tower A crown",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.16,
+    3,
+    10.16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -18.0,
+    46,
+    -81.0
+   ],
+   "yaw": 0.0,
+   "group": 79
+  },
+  {
+   "name": "Back tower A crown top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.0,
+    2.5,
+    6.0
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -18.0,
+    49,
+    -81.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "group": 79
+  },
+  {
+   "name": "Back tower A spire",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.3,
+    9.5,
+    0.3
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -18.0,
+    51.5,
+    -81.0
+   ],
+   "yaw": 0.0,
+   "group": 79
+  },
+  {
+   "name": "Back tower B core",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    17.2,
+    51.4,
+    15.2
+   ],
+   "color": [
+    0.03,
+    0.055,
+    0.11
+   ],
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "position": [
+    13.0,
+    0.0,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B roof",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    1.2,
+    16
+   ],
+   "color": [
+    0.92,
+    0.93,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    50.8,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 7.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    46.6,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    42.4,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    38.2,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    34.0,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    29.8,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    25.6,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    21.4,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    17.2,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    13.0,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    8.8,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    4.6,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Back tower B floor",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    18,
+    2.1,
+    16
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.0,
+    0.4,
+    -82.0
+   ],
+   "yaw": 0.0,
+   "group": 80
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.5549,
+    29.9,
+    11.1117
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    88.2358,
+    0,
+    0.1987
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.6347,
+    28.5,
+    12.6675
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -84.4223,
+    0,
+    -31.9266
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.6987,
+    21.5,
+    7.4169
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -71.2412,
+    0,
+    -89.0299
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.4106,
+    10.5818,
+    3.7509
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -71.2412,
+    21.5,
+    -89.0299
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.364,
+    36.9,
+    9.8028
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -43.8797,
+    0,
+    -78.0957
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.5113,
+    32.6,
+    11.4062
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    99.9147,
+    0,
+    -13.31
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.7425,
+    9.8224,
+    7.2016
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    99.9147,
+    32.6,
+    -13.31
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.9151,
+    42.6,
+    10.132
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    61.7805,
+    0,
+    -56.8197
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.4901,
+    61.9,
+    8.8886
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -79.7663,
+    0,
+    -8.6904
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.9806,
+    62.7,
+    11.4928
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -60.1723,
+    0,
+    -13.9336
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.5995,
+    5.9606,
+    6.7284
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -60.1723,
+    62.7,
+    -13.9336
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.6019,
+    42.6,
+    10.1725
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -53.4533,
+    0,
+    27.0542
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.359,
+    21.7,
+    12.7246
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -65.9718,
+    0,
+    -61.4812
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.1753,
+    23.9,
+    11.2247
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -63.1093,
+    0,
+    96.1269
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.7989,
+    29.8,
+    12.766
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -54.4113,
+    0,
+    47.5067
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.9156,
+    29.9,
+    12.9668
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -89.6946,
+    0,
+    -46.7775
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.4096,
+    5.4227,
+    5.2383
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -89.6946,
+    29.9,
+    -46.7775
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.8635,
+    30,
+    11.5985
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -28.6738,
+    0,
+    84.4062
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.6049,
+    11.1919,
+    4.6892
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -28.6738,
+    30,
+    84.4062
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.1488,
+    47.7,
+    11.4533
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    41.8018,
+    0,
+    98.6287
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.159,
+    50.5,
+    13.3014
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -88.3453,
+    0,
+    16.1269
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.9201,
+    45.0,
+    12.5337
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    83.3739,
+    0,
+    80.478
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.3553,
+    8.4798,
+    6.7662
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    83.3739,
+    45.0,
+    80.478
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.9533,
+    34.9,
+    13.1585
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -87.318,
+    0,
+    34.6021
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.0565,
+    10.5453,
+    6.6546
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -87.318,
+    34.9,
+    34.6021
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.2085,
+    26.5,
+    11.209
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -86.5733,
+    0,
+    56.5416
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.9465,
+    11.2842,
+    6.1367
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -86.5733,
+    26.5,
+    56.5416
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.0818,
+    28.3,
+    9.2154
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    79.0959,
+    0,
+    -15.8851
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.1098,
+    42.1,
+    7.2904
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -88.4667,
+    0,
+    -85.7658
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.1838,
+    32.9,
+    7.1731
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -100.0243,
+    0,
+    -65.0955
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.6113,
+    7.0183,
+    3.9524
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -100.0243,
+    32.9,
+    -65.0955
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.7914,
+    25.6,
+    8.3954
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    63.9361,
+    0,
+    97.7752
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.7376,
+    4.6119,
+    4.7971
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    63.9361,
+    25.6,
+    97.7752
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.5282,
+    26.4,
+    12.0566
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    84.4973,
+    0,
+    -74.7325
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.6098,
+    29.1,
+    10.246
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    78.8987,
+    0,
+    65.7599
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.599,
+    49.3,
+    8.2103
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    64.3012,
+    0,
+    -79.3167
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.6015,
+    9.5121,
+    4.3019
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    64.3012,
+    49.3,
+    -79.3167
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.6202,
+    33.3,
+    10.4481
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    70.7151,
+    0,
+    44.4956
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.3966,
+    9.5596,
+    4.9068
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    70.7151,
+    33.3,
+    44.4956
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.1819,
+    67.7,
+    9.6685
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    71.4737,
+    0,
+    18.8743
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.0109,
+    35.8,
+    8.4068
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    97.4356,
+    0,
+    11.7967
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.9661,
+    7.6442,
+    5.3186
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    97.4356,
+    35.8,
+    11.7967
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.8845,
+    25.6,
+    10.3121
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    95.0279,
+    0,
+    90.8369
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.7125,
+    29.4,
+    10.0574
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -51.8848,
+    0,
+    -52.8497
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.8102,
+    8.6818,
+    4.516
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -51.8848,
+    29.4,
+    -52.8497
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.3187,
+    60.2,
+    9.2111
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    50.0805,
+    0,
+    68.4806
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.7432,
+    36.6,
+    7.2621
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -64.6865,
+    0,
+    -78.0307
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.4402,
+    4.8352,
+    3.2264
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -64.6865,
+    36.6,
+    -78.0307
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.2345,
+    30.5,
+    12.353
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -91.1154,
+    0,
+    96.396
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.5698,
+    3.1192,
+    6.7228
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -91.1154,
+    30.5,
+    96.396
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.3659,
+    25.2,
+    8.1555
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    49.7815,
+    0,
+    -11.7502
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.8078,
+    55.9,
+    13.3791
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    100.3975,
+    0,
+    67.3546
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.4183,
+    10.9186,
+    8.2304
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    100.3975,
+    55.9,
+    67.3546
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.471,
+    60.8,
+    11.3681
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -101.7963,
+    0,
+    -21.5838
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.4047,
+    8.1262,
+    6.3473
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -101.7963,
+    60.8,
+    -21.5838
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.3078,
+    26.8,
+    12.1716
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    99.858,
+    0,
+    -87.4815
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.5426,
+    3.886,
+    5.966
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    99.858,
+    26.8,
+    -87.4815
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.2782,
+    39.9,
+    7.4098
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -68.8225,
+    0,
+    6.1131
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.5008,
+    5.5718,
+    3.6141
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -68.8225,
+    39.9,
+    6.1131
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.6635,
+    37.7,
+    13.5609
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    98.419,
+    0,
+    -43.7458
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.9834,
+    31.2,
+    13.6684
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    57.8171,
+    0,
+    13.0917
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.5143,
+    41.4,
+    8.9006
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    59.1362,
+    0,
+    31.7453
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.5756,
+    34.1,
+    13.9243
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    64.4544,
+    0,
+    -18.9479
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.5496,
+    35.5,
+    7.5811
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -83.8205,
+    0,
+    81.2853
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.4249,
+    3.6847,
+    4.4435
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -83.8205,
+    35.5,
+    81.2853
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.9804,
+    45.2,
+    8.0004
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    46.7994,
+    0,
+    45.4082
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.1209,
+    8.1235,
+    4.5621
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    46.7994,
+    45.2,
+    45.4082
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.1556,
+    39.0,
+    10.6095
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    79.2268,
+    0,
+    -36.2719
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.4556,
+    50.5,
+    10.7614
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    97.4005,
+    0,
+    41.1327
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.2556,
+    9.0006,
+    6.4385
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    97.4005,
+    50.5,
+    41.1327
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.2076,
+    33.9,
+    12.3025
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -65.5227,
+    0,
+    -36.3497
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.7961,
+    10.9868,
+    5.6901
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -65.5227,
+    33.9,
+    -36.3497
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.6029,
+    25.0,
+    8.6633
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -46.8936,
+    0,
+    104.0686
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.101,
+    24.2,
+    8.0984
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    44.3638,
+    0,
+    28.0025
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.4788,
+    11.9381,
+    4.4774
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    44.3638,
+    24.2,
+    28.0025
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.0014,
+    36.9,
+    9.1252
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    94.7428,
+    0,
+    24.1534
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.779,
+    4.8757,
+    5.4597
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    94.7428,
+    36.9,
+    24.1534
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.1799,
+    20.8,
+    9.1752
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -71.2293,
+    0,
+    72.7378
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.9488,
+    61.3,
+    10.2066
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    43.6813,
+    0,
+    -44.9794
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.9984,
+    5.6135,
+    5.5918
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    43.6813,
+    61.3,
+    -44.9794
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.9492,
+    38.7,
+    13.3284
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -78.2024,
+    0,
+    100.7685
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.9145,
+    11.9292,
+    8.2401
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -78.2024,
+    38.7,
+    100.7685
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.686,
+    32.1,
+    11.0151
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -43.9755,
+    0,
+    85.6076
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.5412,
+    4.6206,
+    4.4907
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -43.9755,
+    32.1,
+    85.6076
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.1541,
+    26.1,
+    7.4886
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    52.3922,
+    0,
+    -31.659
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.6007,
+    9.2541,
+    3.0888
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    52.3922,
+    26.1,
+    -31.659
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.9498,
+    44.2,
+    12.6368
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    34.4663,
+    0,
+    79.5653
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.4141,
+    54.2,
+    11.4268
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    78.9813,
+    0,
+    105.09
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.8312,
+    5.8169,
+    6.5611
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    78.9813,
+    54.2,
+    105.09
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.6102,
+    31.7,
+    8.9961
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -51.8121,
+    0,
+    67.0378
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.3844,
+    11.0733,
+    4.0008
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -51.8121,
+    31.7,
+    67.0378
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.4576,
+    28.9,
+    8.1562
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    93.9183,
+    0,
+    -57.5633
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.0236,
+    20.4,
+    9.1771
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    60.6544,
+    0,
+    -44.8808
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.7192,
+    8.2983,
+    4.2539
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    60.6544,
+    20.4,
+    -44.8808
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.2012,
+    39.3,
+    8.7838
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -85.5968,
+    0,
+    70.4716
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.2546,
+    52.4,
+    9.6909
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    84.6707,
+    0,
+    -87.9613
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.6787,
+    29.1,
+    7.6513
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -69.3226,
+    0,
+    39.7105
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.9323,
+    7.9787,
+    4.3485
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -69.3226,
+    29.1,
+    39.7105
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.7573,
+    42.7,
+    8.6753
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -103.8067,
+    0,
+    15.6748
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.3104,
+    35.0,
+    7.1856
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    102.6741,
+    0,
+    -68.2112
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.5128,
+    10.5482,
+    4.2547
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    102.6741,
+    35.0,
+    -68.2112
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.3243,
+    39.4,
+    12.3576
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    -44.9835,
+    0,
+    -14.4466
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.7045,
+    4.322,
+    7.3162
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -44.9835,
+    39.4,
+    -14.4466
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.1875,
+    18.3,
+    8.1819
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    46.7931,
+    0,
+    -57.182
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.4524,
+    26.3,
+    10.0152
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -81.9888,
+    0,
+    -63.6977
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.9995,
+    11.5706,
+    5.2972
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -81.9888,
+    26.3,
+    -63.6977
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.9573,
+    29.9,
+    11.5059
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    76.0343,
+    0,
+    -53.194
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.1028,
+    10.1997,
+    5.2701
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    76.0343,
+    29.9,
+    -53.194
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.4245,
+    30,
+    11.9254
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    1.3493,
+    0,
+    94.4476
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.5485,
+    56.2,
+    8.8258
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -94.416,
+    0,
+    -9.6047
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.2042,
+    10.9802,
+    4.9157
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -94.416,
+    56.2,
+    -9.6047
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.882,
+    43.7,
+    8.6351
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    99.9669,
+    0,
+    -27.0516
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.9358,
+    10.4235,
+    3.587
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    99.9669,
+    43.7,
+    -27.0516
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.9431,
+    32.5,
+    10.5644
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -47.2956,
+    0,
+    -35.5604
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.8358,
+    29.6,
+    11.0995
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -100.8902,
+    0,
+    60.4998
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0314,
+    10.9368,
+    5.0642
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -100.8902,
+    29.6,
+    60.4998
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.3355,
+    33.6,
+    13.6085
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    71.9693,
+    0,
+    0.0791
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.438,
+    4.4655,
+    5.6129
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    71.9693,
+    33.6,
+    0.0791
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.4812,
+    48.0,
+    7.1373
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -68.009,
+    0,
+    53.8046
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.0741,
+    64.3,
+    12.3805
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    47.1561,
+    0,
+    -80.4038
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.5617,
+    58.5,
+    9.873
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -58.0434,
+    0,
+    79.4022
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.5678,
+    21.4,
+    7.1555
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    60.0252,
+    0,
+    84.7327
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.4122,
+    34.3,
+    10.4441
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    45.217,
+    0,
+    5.7068
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.7133,
+    6.3413,
+    6.6413
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    45.217,
+    34.3,
+    5.7068
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    10.5557,
+    24.6,
+    9.7161
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    -72.88,
+    0,
+    20.4902
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.0729,
+    3.0836,
+    4.6694
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -72.88,
+    24.6,
+    20.4902
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.0137,
+    66.1,
+    9.2975
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -103.7723,
+    0,
+    -91.7988
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.0108,
+    5.0922,
+    5.3168
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -103.7723,
+    66.1,
+    -91.7988
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.8437,
+    35.6,
+    11.2106
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -101.7611,
+    0,
+    2.3331
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.8257,
+    9.1383,
+    6.1173
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -101.7611,
+    35.6,
+    2.3331
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.566,
+    35.2,
+    8.198
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    21.0072,
+    0,
+    97.9149
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    6.4119,
+    6.9792,
+    3.8747
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    21.0072,
+    35.2,
+    97.9149
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.1449,
+    50.1,
+    13.0732
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    85.9122,
+    0,
+    41.9835
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    3.4397,
+    3.6423,
+    6.2937
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    85.9122,
+    50.1,
+    41.9835
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.5434,
+    47.3,
+    7.0329
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    75.5154,
+    0,
+    29.2086
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.7705,
+    9.9506,
+    4.2525
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    75.5154,
+    47.3,
+    29.2086
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    13.2804,
+    20.1,
+    9.7774
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    102.0966,
+    0,
+    -0.466
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.3694,
+    20.1,
+    10.7157
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -33.3905,
+    0,
+    101.5074
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.4755,
+    23.8,
+    7.5758
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -95.2025,
+    0,
+    82.318
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.9603,
+    28.2,
+    9.1281
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    62.5848,
+    0,
+    71.691
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.38
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    9.9746,
+    46.4,
+    7.9607
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "position": [
+    -79.0519,
+    0,
+    -76.3004
+   ],
+   "yaw": 0.0,
+   "texture": "Tiles",
+   "textureScale": 8.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    4.3721,
+    5.4873,
+    3.4894
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -79.0519,
+    46.4,
+    -76.3004
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    7.987,
+    31.0,
+    8.7959
+   ],
+   "color": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "roughness": 0.18,
+   "metallic": 0.4,
+   "position": [
+    -43.8406,
+    0,
+    39.9523
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 12.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.14
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    12.1601,
+    32.9,
+    7.6362
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    98.9164,
+    0,
+    53.248
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    11.9631,
+    30,
+    10.3776
+   ],
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.2,
+   "position": [
+    -10.9382,
+    0,
+    80.4663
+   ],
+   "yaw": 0.0,
+   "texture": "Grid",
+   "textureScale": 10.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.26
+  },
+  {
+   "name": "Skyline",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    8.8478,
+    42.5,
+    11.5548
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -103.5177,
+    0,
+    93.7299
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Skyline top",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    5.091,
+    4.1135,
+    6.6486
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    -103.5177,
+    42.5,
+    93.7299
+   ],
+   "yaw": 0.0,
+   "emissive": [
+    0.34,
+    0.52,
+    0.85
+   ],
+   "emissiveStrength": 0.5
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -86.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -78.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -70.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -62.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -54.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -46.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -38.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -30.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -22.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -14.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    -6.25
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    1.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    9.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    17.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    25.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    33.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    41.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    49.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    57.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    65.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    73.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    81.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    89.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Lane mark",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.18,
+    0.02,
+    3.5
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.69,
+    0,
+    97.75
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    11.525,
+    0,
+    -38.2
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.025,
+    0,
+    -38.2
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.525,
+    0,
+    -38.2
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.025,
+    0,
+    -38.2
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.525,
+    0,
+    -38.2
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    14.025,
+    0,
+    -38.2
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    11.525,
+    0,
+    10.3
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.025,
+    0,
+    10.3
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.525,
+    0,
+    10.3
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.025,
+    0,
+    10.3
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.525,
+    0,
+    10.3
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    14.025,
+    0,
+    10.3
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    11.525,
+    0,
+    35.8
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.025,
+    0,
+    35.8
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    12.525,
+    0,
+    35.8
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.025,
+    0,
+    35.8
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    13.525,
+    0,
+    35.8
+   ],
+   "yaw": 0.0,
+   "group": 81
+  },
+  {
+   "name": "Crossing",
+   "shape": "Box",
+   "steps": 8,
+   "size": [
+    0.25,
+    0.02,
+    1.8
+   ],
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "position": [
+    14.025,
+    0,
+    35.8
+   ],
+   "yaw": 0.0,
+   "group": 81
+  }
+ ],
+ "lights": [],
+ "models": [],
+ "spawns": [
+  {
+   "name": "Spawn",
+   "position": [
+    0.0,
+    24.0,
+    -56.0
+   ],
+   "yaw": 0.0
+  }
+ ],
+ "settings": {
+  "sunIntensity": 4.6,
+  "sunAzimuth": -108.0,
+  "sunElevation": 43.0,
+  "envIntensity": 1.35,
+  "shadows": true,
+  "exposure": 1.0,
+  "bloom": true,
+  "bloomStrength": 0.07,
+  "tonemapper": 3,
+  "ssao": false,
+  "ssaoRadius": 0.1,
+  "ssaoIntensity": 1.0,
+  "reflections": false,
+  "reflectionStrength": 1.0,
+  "floorRoughness": 0.5,
+  "ambientOcclusion": true,
+  "ambientFloor": 0.12,
+  "lightShafts": false
+ },
+ "camera": {
+  "position": [
+   -3.0,
+   37.0,
+   -74.0
+  ],
+  "yaw": 88.0,
+  "pitch": -9.0
+ }
+}
