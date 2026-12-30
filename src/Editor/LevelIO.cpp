@@ -48,6 +48,11 @@ bool saveLevelFile(const std::string& path, const LevelData& level, std::string&
             entry["texture"] = brush.def.texture;
             entry["textureScale"] = brush.def.textureScale;
         }
+        if (brush.def.glows())
+        {
+            entry["emissive"] = toJson(brush.def.emissive);
+            entry["emissiveStrength"] = brush.def.emissiveStrength;
+        }
         entry["position"] = toJson(brush.position);
         entry["yaw"] = brush.yawDegrees;
         if (brush.hidden)
@@ -176,6 +181,13 @@ bool saveLevelFile(const std::string& path, const LevelData& level, std::string&
         settings["floorRoughness"] = s.floorRoughness;
         settings["ambientOcclusion"] = s.ambientOcclusion;
         settings["ambientFloor"] = s.ambientFloor;
+        settings["lightShafts"] = s.lightShafts;
+        settings["shaftStrength"] = s.shaftStrength;
+        settings["shaftDensity"] = s.shaftDensity;
+        settings["shaftDirectionality"] = s.shaftDirectionality;
+        settings["shaftDistance"] = s.shaftDistance;
+        settings["shaftQuality"] = s.shaftQuality;
+        settings["shaftTint"] = toJson(glm::vec3(s.shaftTint[0], s.shaftTint[1], s.shaftTint[2]));
         root["settings"] = settings;
     }
 
@@ -249,6 +261,8 @@ bool loadLevelFile(const std::string& path, LevelData& level, std::string& error
                 brush.def.metallic = entry.value("metallic", brush.def.metallic);
                 brush.def.texture = entry.value("texture", std::string());
                 brush.def.textureScale = std::clamp(entry.value("textureScale", brush.def.textureScale), 0.1f, 100.0f);
+                brush.def.emissive = toVec3(entry.value("emissive", Json()), brush.def.emissive);
+                brush.def.emissiveStrength = std::clamp(entry.value("emissiveStrength", brush.def.emissiveStrength), 0.0f, 50.0f);
                 brush.position = toVec3(entry.value("position", Json()), glm::vec3(0.0f));
                 brush.yawDegrees = entry.value("yaw", 0.0f);
                 brush.hidden = entry.value("hidden", false);
@@ -338,6 +352,15 @@ bool loadLevelFile(const std::string& path, LevelData& level, std::string& error
             s.floorRoughness = settings.value("floorRoughness", s.floorRoughness);
             s.ambientOcclusion = settings.value("ambientOcclusion", s.ambientOcclusion);
             s.ambientFloor = std::clamp(settings.value("ambientFloor", s.ambientFloor), 0.0f, 1.0f);
+            s.lightShafts = settings.value("lightShafts", s.lightShafts);
+            s.shaftStrength = std::max(settings.value("shaftStrength", s.shaftStrength), 0.0f);
+            s.shaftDensity = std::clamp(settings.value("shaftDensity", s.shaftDensity), 0.0f, 1.0f);
+            s.shaftDirectionality = std::clamp(settings.value("shaftDirectionality", s.shaftDirectionality), 0.0f, 0.9f);
+            s.shaftDistance = std::clamp(settings.value("shaftDistance", s.shaftDistance), 1.0f, 500.0f);
+            s.shaftQuality = std::clamp(settings.value("shaftQuality", s.shaftQuality), 0, SHAFT_QUALITY_COUNT - 1);
+            const glm::vec3 tint = toVec3(settings.value("shaftTint", Json()),
+                                          glm::vec3(s.shaftTint[0], s.shaftTint[1], s.shaftTint[2]));
+            s.shaftTint = { tint.x, tint.y, tint.z };
             loaded.hasSettings = true;
         }
 

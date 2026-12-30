@@ -396,6 +396,12 @@ void Editor::drawToolsPanel()
     ImGui::ColorEdit3("Color##new", &m_newBrush.color.x);
     ImGui::SliderFloat("Roughness##new", &m_newBrush.roughness, 0.05f, 1.0f, "%.2f");
     ImGui::SliderFloat("Metallic##new", &m_newBrush.metallic, 0.0f, 1.0f, "%.2f");
+    ImGui::SliderFloat("Glow##new", &m_newBrush.emissiveStrength, 0.0f, 20.0f, "%.2f", ImGuiSliderFlags_AlwaysClamp);
+    hint("Brightness of the glow. Glowing brushes cast no shadows and do not light the room, so pair them with a light");
+    if (m_newBrush.glows())
+    {
+        ImGui::ColorEdit3("Glow color##new", &m_newBrush.emissive.x);
+    }
     drawTextureControls(m_newBrush, "##new");
 
     float third = (ImGui::GetContentRegionAvail().x - spacing * 2.0f) / 3.0f;
@@ -831,6 +837,12 @@ void Editor::drawBrushProperties(BrushDef& brush)
     changed |= ImGui::ColorEdit3("Color##selected", &brush.color.x);
     changed |= ImGui::SliderFloat("Roughness##selected", &brush.roughness, 0.05f, 1.0f, "%.2f");
     changed |= ImGui::SliderFloat("Metallic##selected", &brush.metallic, 0.0f, 1.0f, "%.2f");
+    changed |= ImGui::SliderFloat("Glow##selected", &brush.emissiveStrength, 0.0f, 20.0f, "%.2f", ImGuiSliderFlags_AlwaysClamp);
+    hint("Brightness of the glow. Glowing brushes cast no shadows and do not light the room, so pair them with a light");
+    if (brush.glows())
+    {
+        changed |= ImGui::ColorEdit3("Glow color##selected", &brush.emissive.x);
+    }
     changed |= drawTextureControls(brush, "##selected");
 
     if (changed)

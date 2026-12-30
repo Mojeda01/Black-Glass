@@ -26,6 +26,14 @@ void BlackGlass::createEffectResources()
         VK_IMAGE_USAGE_COLOR_ATTACHMENT_BIT | VK_IMAGE_USAGE_SAMPLED_BIT,
         VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT, VK_IMAGE_ASPECT_COLOR_BIT);
 
+    for (AllocatedImage* image : { &M_SHAFTRAW, &M_SHAFTBLUR })
+    {
+        *image = createImage(
+            std::max((width + 1) / 2, 1u), std::max((height + 1) / 2, 1u), HDR_FORMAT, VK_IMAGE_TILING_OPTIMAL,
+            VK_IMAGE_USAGE_COLOR_ATTACHMENT_BIT | VK_IMAGE_USAGE_SAMPLED_BIT,
+            VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT, VK_IMAGE_ASPECT_COLOR_BIT);
+    }
+
     M_REFLCOLOR = createImage(
         reflWidth, reflHeight, HDR_FORMAT, VK_IMAGE_TILING_OPTIMAL,
         VK_IMAGE_USAGE_COLOR_ATTACHMENT_BIT | VK_IMAGE_USAGE_SAMPLED_BIT,
@@ -82,6 +90,8 @@ void BlackGlass::destroyEffectResources()
     destroyImage(M_PREPASSDEPTH);
     destroyImage(M_AORAW);
     destroyImage(M_AOBLUR);
+    destroyImage(M_SHAFTRAW);
+    destroyImage(M_SHAFTBLUR);
     destroyImage(M_REFLMSAA);
     destroyImage(M_REFLCOLOR);
     destroyImage(M_REFLDEPTH);
@@ -128,7 +138,7 @@ void BlackGlass::createEffectPipelines()
 
     VkPushConstantRange pushRange{};
     pushRange.stageFlags = VK_SHADER_STAGE_FRAGMENT_BIT;
-    pushRange.size = sizeof(glm::vec4);
+    pushRange.size = sizeof(glm::vec4) * 2;
 
     VkPipelineLayoutCreateInfo pipelineLayoutInfo{};
     pipelineLayoutInfo.sType = VK_STRUCTURE_TYPE_PIPELINE_LAYOUT_CREATE_INFO;
@@ -168,10 +178,8 @@ void BlackGlass::createEffectPipelines()
     dynamicState.pDynamicStates = dynamicStates;
 
     {
-        auto shaderCode = readFile(std::string(BLACK_GLASS_SHADER_DIR) + "/ssao.spv");
-        VkShaderModule shaderModule = createShaderModule(shaderCode);
-
-        auto build = [&](const char* fragmentEntry) -> VkPipeline
+        auto build = [&](VkShaderModule shaderModule, const char* fragmentEntry, VkFormat colorFormat,
+                         bool additive) -> VkPipeline
         {
             VkPipelineShaderStageCreateInfo stages[2]{};
             stages[0].sType = VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO;
@@ -189,13 +197,22 @@ void BlackGlass::createEffectPipelines()
             VkPipelineColorBlendAttachmentState blendAttachment{};
             blendAttachment.colorWriteMask = VK_COLOR_COMPONENT_R_BIT | VK_COLOR_COMPONENT_G_BIT |
                                              VK_COLOR_COMPONENT_B_BIT | VK_COLOR_COMPONENT_A_BIT;
+            if (additive)
+            {
+                blendAttachment.blendEnable = VK_TRUE;
+                blendAttachment.srcColorBlendFactor = VK_BLEND_FACTOR_DST_ALPHA;
+                blendAttachment.dstColorBlendFactor = VK_BLEND_FACTOR_ONE;
+                blendAttachment.colorBlendOp = VK_BLEND_OP_ADD;
+                blendAttachment.srcAlphaBlendFactor = VK_BLEND_FACTOR_ZERO;
+                blendAttachment.dstAlphaBlendFactor = VK_BLEND_FACTOR_ONE;
+                blendAttachment.alphaBlendOp = VK_BLEND_OP_ADD;
+            }
 
             VkPipelineColorBlendStateCreateInfo colorBlending{};
             colorBlending.sType = VK_STRUCTURE_TYPE_PIPELINE_COLOR_BLEND_STATE_CREATE_INFO;
             colorBlending.attachmentCount = 1;
             colorBlending.pAttachments = &blendAttachment;
 
-            VkFormat colorFormat = VK_FORMAT_R8_UNORM;
             VkPipelineRenderingCreateInfo renderingInfo{};
             renderingInfo.sType = VK_STRUCTURE_TYPE_PIPELINE_RENDERING_CREATE_INFO;
             renderingInfo.colorAttachmentCount = 1;
@@ -223,9 +240,19 @@ void BlackGlass::createEffectPipelines()
             return pipeline;
         };
 
-        M_SSAOPIPELINE = build("ssaoFragment");
-        M_SSAOBLURPIPELINE = build("ssaoBlurFragment");
-        vkDestroyShaderModule(M_DEVICE, shaderModule, nullptr);
+        auto ssaoCode = readFile(std::string(BLACK_GLASS_SHADER_DIR) + "/ssao.spv");
+        VkShaderModule ssaoModule = createShaderModule(ssaoCode);
+        M_SSAOPIPELINE = build(ssaoModule, "ssaoFragment", VK_FORMAT_R8_UNORM, false);
+        M_SSAOBLURPIPELINE = build(ssaoModule, "ssaoBlurFragment", VK_FORMAT_R8_UNORM, false);
+        vkDestroyShaderModule(M_DEVICE, ssaoModule, nullptr);
+
+        auto shaftCode = readFile(std::string(BLACK_GLASS_SHADER_DIR) + "/shafts.spv");
+        VkShaderModule shaftModule = createShaderModule(shaftCode);
+        M_SHAFTPIPELINE = build(shaftModule, "shaftsFragment", HDR_FORMAT, false);
+        M_SHAFTBLURPIPELINE = build(shaftModule, "shaftsBlurFragment", HDR_FORMAT, false);
+        M_SHAFTADDPIPELINE = build(shaftModule, "shaftsCompositeFragment", HDR_FORMAT, true);
+        M_SHAFTVIEWPIPELINE = build(shaftModule, "shaftsCompositeFragment", HDR_FORMAT, false);
+        vkDestroyShaderModule(M_DEVICE, shaftModule, nullptr);
     }
 
     {
@@ -284,5 +311,5 @@ void BlackGlass::createEffectPipelines()
         vkDestroyShaderModule(M_DEVICE, shaderModule, nullptr);
     }
 
-    std::cout << "  [createEffectPipelines] SUCCESS - Prepass, SSAO and blur pipelines created.\n";
+    std::cout << "  [createEffectPipelines] SUCCESS - Prepass, SSAO and light shaft pipelines created.\n";
 }

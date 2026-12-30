@@ -217,6 +217,7 @@ constexpr uint32_t AMBIENT_A_BINDING_INDEX = LIGHT_SHADOW_BINDING_INDEX + 1;
 constexpr uint32_t AMBIENT_B_BINDING_INDEX = AMBIENT_A_BINDING_INDEX + 1;
 constexpr uint32_t GRAPHICS_BINDING_COUNT = AMBIENT_B_BINDING_INDEX + 1;
 constexpr uint32_t GROUND_BOX_MAX = 8;
+constexpr int DEBUG_VIEW_SHAFTS = 11;
 constexpr uint32_t SHADOW_MAP_SIZE = 4096;
 constexpr VkFormat SHADOW_FORMAT = VK_FORMAT_D32_SFLOAT;
 
@@ -346,7 +347,7 @@ private:
     bool m_showUi = true;
     bool m_showLibrary = false;
     bool m_showSettings = false;
-    static constexpr uint32_t GPU_TIMESTAMPS = 7;
+    static constexpr uint32_t GPU_TIMESTAMPS = 8;
     static constexpr uint32_t GPU_SEGMENTS = GPU_TIMESTAMPS - 1;
     static constexpr size_t FRAME_HISTORY = 120;
     VkQueryPool M_TIMESTAMPPOOL = VK_NULL_HANDLE;
@@ -422,6 +423,8 @@ private:
     AllocatedImage M_PREPASSDEPTH{};
     AllocatedImage M_AORAW{};
     AllocatedImage M_AOBLUR{};
+    AllocatedImage M_SHAFTRAW{};
+    AllocatedImage M_SHAFTBLUR{};
     AllocatedImage M_REFLMSAA{};
     AllocatedImage M_REFLCOLOR{};
     AllocatedImage M_REFLDEPTH{};
@@ -431,7 +434,12 @@ private:
     VkPipeline M_PREPASSPIPELINE = VK_NULL_HANDLE;
     VkPipeline M_SSAOPIPELINE = VK_NULL_HANDLE;
     VkPipeline M_SSAOBLURPIPELINE = VK_NULL_HANDLE;
+    VkPipeline M_SHAFTPIPELINE = VK_NULL_HANDLE;
+    VkPipeline M_SHAFTBLURPIPELINE = VK_NULL_HANDLE;
+    VkPipeline M_SHAFTADDPIPELINE = VK_NULL_HANDLE;
+    VkPipeline M_SHAFTVIEWPIPELINE = VK_NULL_HANDLE;
     bool m_ssaoActive = false;
+    bool m_shaftsActive = false;
     bool m_reflectionActive = false;
     float m_ssaoWorldRadius = 0.1f;
 

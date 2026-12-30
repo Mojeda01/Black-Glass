@@ -37,7 +37,8 @@ const char* const DEBUG_VIEW_NAMES[] = {
     "7  Diffuse + direct",
     "8  Facing",
     "9  Vertex normal",
-    "10  Ambient visibility"
+    "10  Ambient visibility",
+    "11  Light shafts only"
 };
 
 constexpr const char* SETTINGS_FILE = "black_glass_settings.cfg";
@@ -84,6 +85,15 @@ bool saveSettings(const RenderSettings& s, const std::string& path)
     out << "floorRoughness=" << s.floorRoughness << "\n";
     out << "ambientOcclusion=" << (s.ambientOcclusion ? 1 : 0) << "\n";
     out << "ambientFloor=" << s.ambientFloor << "\n";
+    out << "lightShafts=" << (s.lightShafts ? 1 : 0) << "\n";
+    out << "shaftStrength=" << s.shaftStrength << "\n";
+    out << "shaftDensity=" << s.shaftDensity << "\n";
+    out << "shaftDirectionality=" << s.shaftDirectionality << "\n";
+    out << "shaftDistance=" << s.shaftDistance << "\n";
+    out << "shaftQuality=" << s.shaftQuality << "\n";
+    out << "shaftTintR=" << s.shaftTint[0] << "\n";
+    out << "shaftTintG=" << s.shaftTint[1] << "\n";
+    out << "shaftTintB=" << s.shaftTint[2] << "\n";
     return static_cast<bool>(out);
 }
 
@@ -131,6 +141,15 @@ bool loadSettings(RenderSettings& s, const std::string& path)
         else if (key == "floorRoughness") s.floorRoughness = value;
         else if (key == "ambientOcclusion") s.ambientOcclusion = value != 0.0f;
         else if (key == "ambientFloor") s.ambientFloor = std::clamp(value, 0.0f, 1.0f);
+        else if (key == "lightShafts") s.lightShafts = value != 0.0f;
+        else if (key == "shaftStrength") s.shaftStrength = std::max(value, 0.0f);
+        else if (key == "shaftDensity") s.shaftDensity = std::clamp(value, 0.0f, 1.0f);
+        else if (key == "shaftDirectionality") s.shaftDirectionality = std::clamp(value, 0.0f, 0.9f);
+        else if (key == "shaftDistance") s.shaftDistance = std::clamp(value, 1.0f, 500.0f);
+        else if (key == "shaftQuality") s.shaftQuality = std::clamp(static_cast<int>(value), 0, SHAFT_QUALITY_COUNT - 1);
+        else if (key == "shaftTintR") s.shaftTint[0] = value;
+        else if (key == "shaftTintG") s.shaftTint[1] = value;
+        else if (key == "shaftTintB") s.shaftTint[2] = value;
     }
     return true;
 }
@@ -860,6 +879,49 @@ void BlackGlass::drawSettingsWindow()
                     }
                 }
 
+                if (ImGui::CollapsingHeader("Light shafts", ImGuiTreeNodeFlags_DefaultOpen))
+                {
+                    ImGui::Checkbox("Enabled##shafts", &m_settings.lightShafts);
+                    tip("Visible sunlight in dusty air, costs a depth prepass and a half-resolution pass");
+                    ImGui::SliderFloat("Strength##shafts", &m_settings.shaftStrength, 0.0f, 10.0f, "%.2f");
+                    tip("Brightness of the sun or moon beams");
+                    ImGui::SliderFloat("Density##shafts", &m_settings.shaftDensity, 0.0f, 0.5f, "%.3f");
+                    tip("How dusty the air is, from a faint haze to thick smoke");
+                    ImGui::ColorEdit3("Tint##shafts", m_settings.shaftTint.data());
+                    ImGui::SliderFloat("Directionality##shafts", &m_settings.shaftDirectionality, 0.0f, 0.9f, "%.2f");
+                    tip("0 glows evenly, higher values glow mostly when you look towards the light");
+                    ImGui::SliderFloat("Max distance##shafts", &m_settings.shaftDistance, 5.0f, 200.0f, "%.0f m");
+                    tip("How far beams are calculated. Shorter distances look cleaner at the same quality");
+                    ImGui::Combo("Quality##shafts", &m_settings.shaftQuality, SHAFT_QUALITY_NAMES, SHAFT_QUALITY_COUNT);
+                    tip("Samples along each ray: 16, 32 or 64");
+
+                    bool shaftsOnly = m_debugView == DEBUG_VIEW_SHAFTS;
+                    if (ImGui::Checkbox("Show shafts only", &shaftsOnly))
+                    {
+                        m_debugView = shaftsOnly ? DEBUG_VIEW_SHAFTS : 0;
+                    }
+
+                    if (m_settings.lightShafts && M_IBLFROMFILE)
+                    {
+                        ImGui::TextDisabled("No beams: the sun is off while an HDR environment is loaded");
+                    }
+                    else if (m_settings.lightShafts && (!m_settings.shadows || m_settings.sunIntensity <= 0.0f))
+                    {
+                        ImGui::TextDisabled("No beams: they need shadows and some sun intensity");
+                    }
+
+                    if (ImGui::SmallButton("Reset##shafts"))
+                    {
+                        m_settings.lightShafts = m_defaultSettings.lightShafts;
+                        m_settings.shaftStrength = m_defaultSettings.shaftStrength;
+                        m_settings.shaftDensity = m_defaultSettings.shaftDensity;
+                        m_settings.shaftDirectionality = m_defaultSettings.shaftDirectionality;
+                        m_settings.shaftDistance = m_defaultSettings.shaftDistance;
+                        m_settings.shaftQuality = m_defaultSettings.shaftQuality;
+                        m_settings.shaftTint = m_defaultSettings.shaftTint;
+                    }
+                }
+
                 if (ImGui::CollapsingHeader("Post-processing", ImGuiTreeNodeFlags_DefaultOpen))
                 {
                     float stops = std::log2(m_settings.exposure);
@@ -935,7 +997,7 @@ void BlackGlass::drawSettingsWindow()
                     if (m_timestampsSupported && m_gpuTimingsEnabled)
                     {
                         static const char* const names[GPU_SEGMENTS] = {
-                            "SSAO", "Reflections", "Main pass", "Glass", "Bloom", "Composite + UI"
+                            "SSAO", "Reflections", "Main pass", "Glass", "Light shafts", "Bloom", "Composite + UI"
                         };
 
                         float total = 0.0f;

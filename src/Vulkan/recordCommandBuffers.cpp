@@ -442,7 +442,7 @@ void BlackGlass::recordCommandBuffers(VkCommandBuffer commandBuffer, uint32_t im
     VkRect2D fullScissor{};
     fullScissor.extent = M_SWAPCHAINEXTENT;
 
-    if (m_ssaoActive)
+    if (m_ssaoActive || m_shaftsActive)
     {
         transitionImageLayout(
             commandBuffer, M_PREPASSDEPTH.image,
@@ -513,75 +513,87 @@ void BlackGlass::recordCommandBuffers(VkCommandBuffer commandBuffer, uint32_t im
             VK_PIPELINE_STAGE_2_LATE_FRAGMENT_TESTS_BIT, VK_PIPELINE_STAGE_2_FRAGMENT_SHADER_BIT,
             VK_IMAGE_ASPECT_DEPTH_BIT
         );
+    }
 
-        auto fxPass = [&](VkPipeline pipeline, AllocatedImage& target, VkExtent2D extent, VkImageView inputA,
-                          VkImageView inputB, const glm::vec4& params)
+    auto fxPass = [&](VkPipeline pipeline, AllocatedImage& target, VkExtent2D extent, VkImageView inputA,
+                      VkImageView inputB, const glm::vec4& params,
+                      const glm::vec4& extra = glm::vec4(0.0f), bool ontoScene = false)
+    {
+        transitionImageLayout(
+            commandBuffer, target.image,
+            ontoScene ? VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL : VK_IMAGE_LAYOUT_UNDEFINED,
+            VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL,
+            VK_ACCESS_2_MEMORY_WRITE_BIT,
+            VK_ACCESS_2_COLOR_ATTACHMENT_READ_BIT | VK_ACCESS_2_COLOR_ATTACHMENT_WRITE_BIT,
+            VK_PIPELINE_STAGE_2_ALL_COMMANDS_BIT, VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT
+        );
+
+        VkRenderingAttachmentInfo attachment{};
+        attachment.sType = VK_STRUCTURE_TYPE_RENDERING_ATTACHMENT_INFO;
+        attachment.imageView = target.view;
+        attachment.imageLayout = VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL;
+        attachment.loadOp = ontoScene ? VK_ATTACHMENT_LOAD_OP_LOAD : VK_ATTACHMENT_LOAD_OP_DONT_CARE;
+        attachment.storeOp = VK_ATTACHMENT_STORE_OP_STORE;
+
+        VkRenderingInfo passInfo{};
+        passInfo.sType = VK_STRUCTURE_TYPE_RENDERING_INFO;
+        passInfo.renderArea.extent = extent;
+        passInfo.layerCount = 1;
+        passInfo.colorAttachmentCount = 1;
+        passInfo.pColorAttachments = &attachment;
+
+        VkViewport passViewport{};
+        passViewport.width = static_cast<float>(extent.width);
+        passViewport.height = static_cast<float>(extent.height);
+        passViewport.maxDepth = 1.0f;
+        VkRect2D passScissor{};
+        passScissor.extent = extent;
+
+        vkCmdBeginRendering(commandBuffer, &passInfo);
+        vkCmdBindPipeline(commandBuffer, VK_PIPELINE_BIND_POINT_GRAPHICS, pipeline);
+        vkCmdSetViewport(commandBuffer, 0, 1, &passViewport);
+        vkCmdSetScissor(commandBuffer, 0, 1, &passScissor);
+
+        VkDescriptorImageInfo infos[2]{};
+        infos[0] = { M_POINTSAMPLER, inputA, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL };
+        infos[1] = { M_POINTSAMPLER, inputB, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL };
+
+        VkWriteDescriptorSet writes[3]{};
+        writes[0].sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET;
+        writes[0].dstBinding = 0;
+        writes[0].descriptorCount = 1;
+        writes[0].descriptorType = VK_DESCRIPTOR_TYPE_UNIFORM_BUFFER;
+        writes[0].pBufferInfo = &bufferInfo;
+        for (uint32_t i = 0; i < 2; i++)
         {
-            transitionImageLayout(
-                commandBuffer, target.image,
-                VK_IMAGE_LAYOUT_UNDEFINED, VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL,
-                VK_ACCESS_2_MEMORY_WRITE_BIT, VK_ACCESS_2_COLOR_ATTACHMENT_WRITE_BIT,
-                VK_PIPELINE_STAGE_2_ALL_COMMANDS_BIT, VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT
-            );
+            writes[1 + i].sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET;
+            writes[1 + i].dstBinding = 1 + i;
+            writes[1 + i].descriptorCount = 1;
+            writes[1 + i].descriptorType = VK_DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER;
+            writes[1 + i].pImageInfo = &infos[i];
+        }
+        M_PUSHDESCRIPTORFN(commandBuffer, VK_PIPELINE_BIND_POINT_GRAPHICS, M_FXPIPELINELAYOUT, 0, 3, writes);
+        const glm::vec4 push[2] = { params, extra };
+        vkCmdPushConstants(commandBuffer, M_FXPIPELINELAYOUT, VK_SHADER_STAGE_FRAGMENT_BIT,
+                            0, sizeof(push), push);
+        vkCmdDraw(commandBuffer, 3, 1, 0, 0);
+        vkCmdEndRendering(commandBuffer);
 
-            VkRenderingAttachmentInfo attachment{};
-            attachment.sType = VK_STRUCTURE_TYPE_RENDERING_ATTACHMENT_INFO;
-            attachment.imageView = target.view;
-            attachment.imageLayout = VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL;
-            attachment.loadOp = VK_ATTACHMENT_LOAD_OP_DONT_CARE;
-            attachment.storeOp = VK_ATTACHMENT_STORE_OP_STORE;
+        if (ontoScene)
+        {
+            return;
+        }
 
-            VkRenderingInfo passInfo{};
-            passInfo.sType = VK_STRUCTURE_TYPE_RENDERING_INFO;
-            passInfo.renderArea.extent = extent;
-            passInfo.layerCount = 1;
-            passInfo.colorAttachmentCount = 1;
-            passInfo.pColorAttachments = &attachment;
+        transitionImageLayout(
+            commandBuffer, target.image,
+            VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL,
+            VK_ACCESS_2_COLOR_ATTACHMENT_WRITE_BIT, VK_ACCESS_2_SHADER_SAMPLED_READ_BIT,
+            VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT, VK_PIPELINE_STAGE_2_FRAGMENT_SHADER_BIT
+        );
+    };
 
-            VkViewport passViewport{};
-            passViewport.width = static_cast<float>(extent.width);
-            passViewport.height = static_cast<float>(extent.height);
-            passViewport.maxDepth = 1.0f;
-            VkRect2D passScissor{};
-            passScissor.extent = extent;
-
-            vkCmdBeginRendering(commandBuffer, &passInfo);
-            vkCmdBindPipeline(commandBuffer, VK_PIPELINE_BIND_POINT_GRAPHICS, pipeline);
-            vkCmdSetViewport(commandBuffer, 0, 1, &passViewport);
-            vkCmdSetScissor(commandBuffer, 0, 1, &passScissor);
-
-            VkDescriptorImageInfo infos[2]{};
-            infos[0] = { M_POINTSAMPLER, inputA, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL };
-            infos[1] = { M_POINTSAMPLER, inputB, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL };
-
-            VkWriteDescriptorSet writes[3]{};
-            writes[0].sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET;
-            writes[0].dstBinding = 0;
-            writes[0].descriptorCount = 1;
-            writes[0].descriptorType = VK_DESCRIPTOR_TYPE_UNIFORM_BUFFER;
-            writes[0].pBufferInfo = &bufferInfo;
-            for (uint32_t i = 0; i < 2; i++)
-            {
-                writes[1 + i].sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET;
-                writes[1 + i].dstBinding = 1 + i;
-                writes[1 + i].descriptorCount = 1;
-                writes[1 + i].descriptorType = VK_DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER;
-                writes[1 + i].pImageInfo = &infos[i];
-            }
-            M_PUSHDESCRIPTORFN(commandBuffer, VK_PIPELINE_BIND_POINT_GRAPHICS, M_FXPIPELINELAYOUT, 0, 3, writes);
-            vkCmdPushConstants(commandBuffer, M_FXPIPELINELAYOUT, VK_SHADER_STAGE_FRAGMENT_BIT,
-                                0, sizeof(glm::vec4), &params);
-            vkCmdDraw(commandBuffer, 3, 1, 0, 0);
-            vkCmdEndRendering(commandBuffer);
-
-            transitionImageLayout(
-                commandBuffer, target.image,
-                VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL,
-                VK_ACCESS_2_COLOR_ATTACHMENT_WRITE_BIT, VK_ACCESS_2_SHADER_SAMPLED_READ_BIT,
-                VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT, VK_PIPELINE_STAGE_2_FRAGMENT_SHADER_BIT
-            );
-        };
-
+    if (m_ssaoActive)
+    {
         VkExtent2D aoExtent{ std::max((M_SWAPCHAINEXTENT.width + 1) / 2, 1u),
                              std::max((M_SWAPCHAINEXTENT.height + 1) / 2, 1u) };
         fxPass(M_SSAOPIPELINE, M_AORAW, aoExtent, M_PREPASSDEPTH.view, M_PREPASSDEPTH.view,
@@ -1029,6 +1041,31 @@ void BlackGlass::recordCommandBuffers(VkCommandBuffer commandBuffer, uint32_t im
         vkCmdEndRendering(commandBuffer);
     }
 
+    writeTimestamp(commandBuffer, 4);
+
+    if (m_shaftsActive)
+    {
+        const VkExtent2D shaftExtent{ std::max((M_SWAPCHAINEXTENT.width + 1) / 2, 1u),
+                                      std::max((M_SWAPCHAINEXTENT.height + 1) / 2, 1u) };
+        const float shaftWidth = static_cast<float>(shaftExtent.width);
+        const float shaftHeight = static_cast<float>(shaftExtent.height);
+        const bool shaftsOnly = m_debugView == DEBUG_VIEW_SHAFTS;
+        const int quality = std::clamp(m_settings.shaftQuality, 0, SHAFT_QUALITY_COUNT - 1);
+        const glm::vec3 shaftColor = glm::vec3(m_settings.shaftTint[0], m_settings.shaftTint[1],
+                                               m_settings.shaftTint[2]) * m_settings.shaftStrength;
+
+        fxPass(M_SHAFTPIPELINE, M_SHAFTRAW, shaftExtent, M_PREPASSDEPTH.view, M_SHADOWMAP.view,
+                glm::vec4(m_settings.shaftDensity, m_settings.shaftDirectionality, m_settings.shaftDistance,
+                          static_cast<float>(SHAFT_QUALITY_STEPS[quality])),
+                glm::vec4(shaftColor, 0.0f));
+        fxPass(M_SHAFTBLURPIPELINE, M_SHAFTBLUR, shaftExtent, M_SHAFTRAW.view, M_SHAFTRAW.view,
+                glm::vec4(shaftWidth, shaftHeight, 0.0f, 0.0f));
+        fxPass(shaftsOnly ? M_SHAFTVIEWPIPELINE : M_SHAFTADDPIPELINE, M_HDRCOLOR, M_SWAPCHAINEXTENT,
+                M_SHAFTBLUR.view, M_PREPASSDEPTH.view,
+                glm::vec4(shaftWidth, shaftHeight, shaftsOnly ? m_settings.exposure : 1.0f, 0.0f),
+                glm::vec4(0.0f), true);
+    }
+
     transitionImageLayout(
         commandBuffer, M_HDRCOLOR.image,
         VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL,
@@ -1036,7 +1073,7 @@ void BlackGlass::recordCommandBuffers(VkCommandBuffer commandBuffer, uint32_t im
         VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT, VK_PIPELINE_STAGE_2_FRAGMENT_SHADER_BIT
     );
 
-    writeTimestamp(commandBuffer, 4);
+    writeTimestamp(commandBuffer, 5);
 
     auto fullscreenPass = [&](VkPipeline pipeline, VkImageView target, VkExtent2D extent,
                               VkAttachmentLoadOp loadOp, VkImageView input0, VkImageView input1,
@@ -1157,7 +1194,7 @@ void BlackGlass::recordCommandBuffers(VkCommandBuffer commandBuffer, uint32_t im
         }
     }
 
-    writeTimestamp(commandBuffer, 5);
+    writeTimestamp(commandBuffer, 6);
 
     transitionImageLayout(
         commandBuffer, M_SWAPCHAINIMAGES[imageIndex],
@@ -1186,7 +1223,7 @@ void BlackGlass::recordCommandBuffers(VkCommandBuffer commandBuffer, uint32_t im
         VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT, VK_PIPELINE_STAGE_2_BOTTOM_OF_PIPE_BIT
     );
 
-    writeTimestamp(commandBuffer, 6);
+    writeTimestamp(commandBuffer, 7);
 
     if (vkEndCommandBuffer(commandBuffer) != VK_SUCCESS)
     {

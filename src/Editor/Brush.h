@@ -25,6 +25,11 @@ struct BrushDef
     float metallic = 0.0f;
     std::string texture;
     float textureScale = 2.0f;
+    glm::vec3 emissive{ 1.0f, 0.85f, 0.6f };
+    float emissiveStrength = 0.0f;
+
+    bool glows() const { return emissiveStrength > 0.0f; }
+    glm::vec3 emission() const { return emissive * emissiveStrength; }
 
     bool operator==(const BrushDef&) const = default;
 };

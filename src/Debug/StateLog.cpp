@@ -32,7 +32,7 @@ void StateLog::open()
                   "tonemapper,debugView,models,selected,gpuTimingsOn,extentW,extentH,fbW,fbH,winW,winH,presentMode,images,device,driver,api,env,validation,build,"
                   "cocoa,fullscreen,visible,displaySync,drawableCount,opaque,layerW,layerH,scale,screenName,screenMaxHz,modeW,modeH,modeHz,displayId,primary,screenCount,screens,linkNominalMs,"
                   "appActive,keyWindow,miniaturized,onActiveSpace,screenFraction,screensTouched,presentsWithTransaction,drawableTimeout,"
-                  "fps,maxFrameMs,camSpeed,turnDegPerSec,gpuSsao,gpuRefl,gpuMain,gpuGlass,gpuBloom,gpuComposite,heapUsedMB,heapBudgetMB,vblankHz,presentsPerVblank,phaseLock,phaseMean,repeats,dropped,stepMean,stepCv,linkActualMs,paceHz\n";
+                  "fps,maxFrameMs,camSpeed,turnDegPerSec,gpuSsao,gpuRefl,gpuMain,gpuGlass,gpuShafts,gpuBloom,gpuComposite,heapUsedMB,heapBudgetMB,vblankHz,presentsPerVblank,phaseLock,phaseMean,repeats,dropped,stepMean,stepCv,linkActualMs,paceHz\n";
     }
 }
 

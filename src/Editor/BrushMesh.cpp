@@ -191,6 +191,7 @@ MeshData buildBrushMesh(const BrushDef& def, const ImageData* texture)
     Material material;
     material.params.baseColorFactor = glm::vec4(def.color, 1.0f);
     material.params.factors = glm::vec4(def.metallic, def.roughness, 1.0f, 1.0f);
+    material.params.emissiveFactor = glm::vec4(def.emission(), material.params.emissiveFactor.w);
 
     bool textured = texture && !texture->pixels.empty() && !def.texture.empty();
     material.params.worldUV = glm::vec4(textured ? 1.0f : 0.0f, def.textureScale, 0.0f, 0.0f);
@@ -212,6 +213,7 @@ MeshData buildBrushMesh(const BrushDef& def, const ImageData* texture)
     primitive.firstIndex = 0;
     primitive.indexCount = static_cast<uint32_t>(mesh.indices.size());
     primitive.materialIndex = 0;
+    primitive.castsShadow = !def.glows();
     mesh.primitives.push_back(primitive);
 
     return mesh;

@@ -211,6 +211,11 @@ void BlackGlass::updateUniformBuffer(uint32_t currentImage)
 
     float groundY = M_GROUNDEXTENT.z;
     m_ssaoActive = m_settings.ssao && M_PREPASSDEPTH.image != VK_NULL_HANDLE;
+    m_shaftsActive = m_settings.lightShafts && m_settings.shadows && !M_IBLFROMFILE
+                        && m_settings.sunIntensity > 0.0f && m_settings.shaftStrength > 0.0f
+                        && m_settings.shaftDensity > 0.0f && m_orthoMode == 0
+                        && (m_debugView == 0 || m_debugView == DEBUG_VIEW_SHAFTS)
+                        && M_PREPASSDEPTH.image != VK_NULL_HANDLE;
     m_reflectionActive = m_settings.reflections && m_debugView == 0 && M_GROUND != nullptr
                             && M_REFLCOLOR.image != VK_NULL_HANDLE
                             && m_camera.position.y > groundY + 0.01f;

@@ -32,7 +32,8 @@ namespace
     bool sameMaterial(const BrushDef& a, const BrushDef& b)
     {
         return a.color == b.color && a.roughness == b.roughness && a.metallic == b.metallic &&
-               a.texture == b.texture && a.textureScale == b.textureScale;
+               a.texture == b.texture && a.textureScale == b.textureScale &&
+               a.emissive == b.emissive && a.emissiveStrength == b.emissiveStrength;
     }
 
     bool sameAsset(const BrushDef& a, const BrushDef& b)
@@ -1510,7 +1511,13 @@ private:
         params.factors.x = def.metallic;
         params.factors.y = def.roughness;
         params.worldUV.y = def.textureScale;
+        params.emissiveFactor = glm::vec4(def.emission(), params.emissiveFactor.w);
         std::memcpy(asset.materialBuffer.mapped, &params, sizeof(MaterialParams));
+
+        for (Primitive& primitive : asset.primitives)
+        {
+            primitive.castsShadow = !def.glows();
+        }
 
         BrushDef unit = def;
         unit.size = glm::vec3(1.0f);

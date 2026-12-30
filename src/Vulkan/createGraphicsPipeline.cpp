@@ -215,7 +215,11 @@ void BlackGlass::createGraphicsPipeline()
     skinnedVertexInput.vertexAttributeDescriptionCount = static_cast<uint32_t>(skinnedAttributes.size());
     skinnedVertexInput.pVertexAttributeDescriptions = skinnedAttributes.data();
 
-    colorBlendAttachment.blendEnable = VK_FALSE;
+    colorBlendAttachment.blendEnable = VK_TRUE;
+    colorBlendAttachment.srcColorBlendFactor = VK_BLEND_FACTOR_ONE;
+    colorBlendAttachment.dstColorBlendFactor = VK_BLEND_FACTOR_ZERO;
+    colorBlendAttachment.srcAlphaBlendFactor = VK_BLEND_FACTOR_ZERO;
+    colorBlendAttachment.dstAlphaBlendFactor = VK_BLEND_FACTOR_ZERO;
     depthStencil.depthWriteEnable = VK_TRUE;
     depthStencil.depthCompareOp = VK_COMPARE_OP_LESS;
     pipelineInfo.pStages = skinnedStages;
