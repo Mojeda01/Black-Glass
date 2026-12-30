@@ -20,6 +20,7 @@ void BlackGlass::initVulkan()
 
     std::cout << "→ createSurface()\n";
     createSurface();
+    startBuffering();
 
     std::cout << "→ pickPhysicalDevice()\n";
     pickPhysicalDevice();
@@ -48,7 +49,10 @@ void BlackGlass::initVulkan()
 
     std::cout << "→ initImGui()\n";
     initImGui();
-    startSplash();
+    if (!m_bufferingLayer)
+    {
+        startSplash("buffering.gif");
+    }
     pumpSplash();
 
     std::cout << "→ pickMsaaSamples()\n";

@@ -297,7 +297,9 @@ public:
     bool handleEditorKey(int key, int mods, bool repeat);
     void noteEditorInput();
     void toggleWalkMode(bool fromCamera = false);
-    void startSplash();
+    void startBuffering();
+    void endBuffering();
+    void startSplash(const char* fileName);
     void skipSplash();
     void pumpSplash();
     void finishImGui();
@@ -339,6 +341,7 @@ private:
     bool m_imguiReady = false;
     bool m_imguiBackend = false;
     bool m_loading = false;
+    bool m_bufferingLayer = false;
     double m_splashPumpTime = 0.0;
     bool m_showUi = true;
     bool m_showLibrary = false;

@@ -263,6 +263,14 @@ void BlackGlass::finishImGui()
 
     m_imguiReady = true;
     m_loading = false;
+    if (m_splashSkip)
+    {
+        releaseSplash();
+    }
+    else
+    {
+        startSplash("loading.gif");
+    }
     std::cout << "  [initImGui] SUCCESS - Dear ImGui ready.\n";
 }
 

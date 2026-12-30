@@ -14,7 +14,7 @@ endif()
 option(BLACK_GLASS_VALIDATION "Enable the Vulkan validation layer" ${BLACK_GLASS_VALIDATION_DEFAULT})
 
 option(BLACK_GLASS_COCOA_PROBE "Log Cocoa window and CAMetalLayer state into the state log (macOS only)" ON)
-if(APPLE AND BLACK_GLASS_COCOA_PROBE)
+if(APPLE)
     enable_language(OBJCXX)
 endif()
 

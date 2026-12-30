@@ -200,6 +200,8 @@ void initBlackGlass() {
 
         renderer.initVulkan();
         renderer.finishImGui();
+        renderer.drawFrame();
+        renderer.endBuffering();
 
         while (!window.shouldClose()) {
             window.pollEvents();

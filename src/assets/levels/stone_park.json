@@ -727,17 +727,42 @@
     }
   ],
   "camera": {
-    "pitch": -1.9002240896224976,
+    "pitch": -21.900211334228516,
     "position": [
-      -12.24618911743164,
-      0.301352322101593,
-      -15.129916191101074
+      -12.335858345031738,
+      1.850294828414917,
+      -12.342079162597656
     ],
-    "yaw": -2848.92236328125
+    "yaw": -2887.41943359375
   },
   "lights": [],
-  "models": [],
+  "models": [
+    {
+      "asset": "proprietary assets/shahed_238_drone.glb",
+      "name": "shahed_238_drone",
+      "position": [
+        -9.308837890625,
+        1.0,
+        -11.0
+      ],
+      "scale": 1.0,
+      "yaw": 0.0
+    },
+    {
+      "asset": "proprietary assets/fpv-dron_nonstop.glb",
+      "name": "fpv-dron_nonstop",
+      "position": [
+        -10.371904373168945,
+        0.5,
+        -11.787651062011719
+      ],
+      "scale": 1.0,
+      "yaw": 0.0
+    }
+  ],
   "settings": {
+    "ambientFloor": 0.019999999552965164,
+    "ambientOcclusion": true,
     "bloom": true,
     "bloomStrength": 0.03999999910593033,
     "envIntensity": 1.0,
@@ -754,5 +779,6 @@
     "sunIntensity": 3.0,
     "tonemapper": 0
   },
+  "spawns": [],
   "version": 1
 }

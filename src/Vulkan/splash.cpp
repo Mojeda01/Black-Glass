@@ -1,4 +1,5 @@
 #include "../BlackGlass.h"
+#include "bufferingLayer.h"
 
 #include <algorithm>
 #include <cmath>
@@ -161,9 +162,24 @@ void BlackGlass::pumpSplash()
     M_CURRENTFRAME = (M_CURRENTFRAME + 1) % MAX_FRAMES_IN_FLIGHT;
 }
 
-void BlackGlass::startSplash()
+void BlackGlass::startBuffering()
 {
-    std::string path = std::string(BLACK_GLASS_LOADING_DIR) + "/loading.gif";
+    const std::string path = std::string(BLACK_GLASS_LOADING_DIR) + "/buffering.gif";
+    m_bufferingLayer = startBufferingLayer(m_window, path.c_str());
+    glfwPollEvents();
+}
+
+void BlackGlass::endBuffering()
+{
+    stopBufferingLayer();
+    m_bufferingLayer = false;
+}
+
+void BlackGlass::startSplash(const char* fileName)
+{
+    releaseSplash();
+
+    std::string path = std::string(BLACK_GLASS_LOADING_DIR) + "/" + fileName;
     std::ifstream file(path, std::ios::binary);
     if (!file)
     {
@@ -262,7 +278,6 @@ void BlackGlass::startSplash()
     m_splashColumns = columns;
     m_splashStart = -1.0;
     m_splashElapsed = 0.0;
-    m_splashSkip = false;
     m_splashActive = true;
 }
 
@@ -299,12 +314,12 @@ void BlackGlass::drawSplash()
     m_splashStart = now;
 
     int milliseconds = static_cast<int>(m_splashElapsed * 1000.0);
-    if (m_loading && !m_splashSkip && !m_splashEnds.empty() && milliseconds >= m_splashEnds.back())
+    if (m_loading && !m_splashEnds.empty() && milliseconds >= m_splashEnds.back())
     {
         m_splashElapsed = 0.0;
         milliseconds = 0;
     }
-    if (m_splashSkip || m_splashEnds.empty() || milliseconds >= m_splashEnds.back())
+    if ((m_splashSkip && !m_loading) || m_splashEnds.empty() || milliseconds >= m_splashEnds.back())
     {
         releaseSplash();
         return;

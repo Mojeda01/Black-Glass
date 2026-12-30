@@ -115,7 +115,10 @@ else()
 endif()
 
 if(APPLE)
+    target_sources(black_glass_engine PRIVATE Vulkan/bufferingLayer.mm)
     target_link_libraries(black_glass_engine PUBLIC
+        "-framework Cocoa"
+        "-framework ImageIO"
         "-framework Metal"
         "-framework Foundation"
         "-framework QuartzCore"
@@ -123,6 +126,8 @@ if(APPLE)
         "-framework IOSurface"
     )
     target_compile_definitions(black_glass_engine PRIVATE MVK_CONFIG_LOG_LEVEL=1)
+else()
+    target_sources(black_glass_engine PRIVATE Vulkan/bufferingLayerStub.cpp)
 endif()
 
 target_compile_definitions(black_glass_engine PRIVATE
